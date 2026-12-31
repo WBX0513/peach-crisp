@@ -2,7 +2,14 @@
 
 Update log:
 
-**1.2.4：**
+**1.3-snapshot-1**：
+- Add the Peach Crisp Gift Box, Opened Peach Crisp Gift Box and Gift Box Lid.
+- The gift box can be placed; right-click to put on or take off the lid, with sound effects and subtitles.
+- Add gift box translations for 30 languages.
+- Update to Minecraft 26.4.1 and Fabric Loader 0.20.1.
+- Reorganize the source code according to Fabric's official project structure.
+
+**1.2.4**：
 - The cover icon has been modified.
 - I have added a link for issue reporting to the source code.
 
@@ -84,7 +91,14 @@ The synthesis recipe for Golden Peach Crisp is the same as that for Golden Apple
 
 更新日志：
 
-**1.2.4：**
+**1.3-snapshot-1**：
+- 新增桃酥礼盒、打开的桃酥礼盒和礼盒盖。
+- 礼盒可以放置，右键可盖上或取下盒盖，并配有音效与字幕。
+- 为礼盒添加了 30 种语言的翻译。
+- 更新至 Minecraft 26.4.1 与 Fabric Loader 0.20.1。
+- 按照 Fabric 官方推荐的项目结构重新整理了源代码。
+
+**1.2.4**：
 - 修改了封面图标。
 - 向源代码里加入了问题汇报的链接。
 
