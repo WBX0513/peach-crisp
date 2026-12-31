@@ -1,175 +1,127 @@
-#### Two new foods have been added to Minecraft: Peach Crisp and Golden Peach Crisp.
+# Peach Crisp (桃酥)
 
-Update log:
+[English](#english) | [简体中文](#简体中文)
 
-**1.3-snapshot-1**：
-- Add the Peach Crisp Gift Box, Opened Peach Crisp Gift Box and Gift Box Lid.
-- The gift box can be placed; right-click to put on or take off the lid, with sound effects and subtitles.
-- Add gift box translations for 30 languages.
-- Update to Minecraft 26.4.1 and Fabric Loader 0.20.1.
-- Reorganize the source code according to Fabric's official project structure.
+## English
 
-**1.2.4**：
-- The cover icon has been modified.
-- I have added a link for issue reporting to the source code.
+Peach Crisp is a Fabric mod for Minecraft that adds two new foods — **Peach Crisp** and **Golden Peach Crisp** — along with a placeable **Peach Crisp Gift Box**, new recipes, villager trades, chest loot and advancements.
 
-**1.2.3**：
-- The saturation of the peach crisp was adjusted.
+### Features
 
-**1.2.2**：
-- Add "Obtain Golden Peach Crisp" to the achievement acquisition method for "Peach Crisp!".
+**Peach Crisp**
+- Restores 4 hunger and 6 saturation.
+- Grants Regeneration II for 3 seconds.
+- Crafted from 1 Cookie surrounded by 4 Pink Petals (yields 2).
 
-**1.2.1**：
-- Add the Golden Peach Crisp to the chest of the ruined portal.
+**Golden Peach Crisp**
+- Restores 8 hunger and 12 saturation, and can be eaten even when full.
+- Grants Haste II for 3:00, Resistance I for 1:00 and Regeneration II for 0:10.
+- Crafted like a Golden Apple, with a Peach Crisp in the center (yields 1).
 
-**1.2**：
-- Added some language translations.
+**Peach Crisp Gift Box**
+- Includes the Peach Crisp Gift Box, Opened Peach Crisp Gift Box and Gift Box Lid.
+- Place the gift box in the world; right-click to put the lid on or take it off, with custom sounds and subtitles.
 
-**1.2-pre-2**：
-- Optimized and refactored the code.
-- Added some language translations.
+**World integration**
+- **Chest loot:** Peach Crisps appear in dungeon, abandoned mineshaft, desert pyramid, ancient city and village chests; Golden Peach Crisps appear in ruined portal chests.
+- **Trading:** Master-level Farmers sell 8 Peach Crisps for 5 Emeralds (up to 24 trades).
+- **Advancements:** "Peach Crisp!" (unlocked by obtaining either food) and both foods are included in "Balanced Diet".
+- **Localization:** 30 languages supported.
 
-**1.2-pre-1**：
-- The package name has been modified.
+### Requirements
+- Minecraft 26.4.1
+- Fabric Loader 0.20.1 or newer
+- Fabric API
+- Other Minecraft versions are available on the Modrinth versions page.
 
-**1.2-snapshot-7**：
-- Pig Spirits are now attracted to Golden Peach Crisps, but you cannot barter them with Golden Peach Crisps.
-- If the Pig Spirit takes away your Golden Peach Crisps, it will drop a corresponding number of Golden Peach Crisps when it dies.
+### Installation
+1. Install Fabric Loader for Minecraft 26.4.1.
+2. Download Fabric API and this mod, then place both `.jar` files in the `mods` folder.
+3. Launch the game with the Fabric profile.
 
-**1.2-snapshot-6**：
-- Add golden peach crisp to the "balanced diet" advancement.
+### Build from source
+Requires JDK 25:
 
-**1.2-snapshot-5**：
-- Fixed the bug where the "Peach Crisp" achievement could not be obtained and displayed.
+```bash
+./gradlew build
+```
 
-**1.2-snapshot-4**：
-- Add the mod [Homepage](https://modrinth.com/mod/peach-crisp) into the code.
+The mod jar is generated in `build/libs/`. To regenerate recipes, loot tables, advancements and villager trades:
 
-**1.2-snapshot-3**：
-- Add acoikonjac123 as another mod author in the code.
+```bash
+./gradlew runDatagen
+```
 
-**1.2-snapshot-2**：
-- The unlocking method for the recipes of Peach Crisp and Golden Peach Crisp has been changed.
-- The unlock method for Golden Peach Crisp has been changed to: obtain a gold ingot, peach crisp, or golden peach crisp.
-- The unlock method for Peach Crisp has been changed to: obtain either cookies, pink petal, or peach crisp.
+### Links
+- Modrinth: <https://modrinth.com/mod/peach-crisp>
+- Source code and issues: <https://github.com/WBX0513/peach-crisp>
+- Changelog: [CHANGELOG.md](CHANGELOG.md)
 
-**1.2-snapshot-1**：
-- Add golden peach crisp.
-The synthesis recipe for Golden Peach Crisp is the same as that for Golden Apple, except that the filling is peach crisp instead.
-- Eating Golden Peach Crisp now can restore 8 nutrient and 12 saturation, and Haste II for 3:00, Resistance I for 1:00, and Health Regeneration II for 0:10.
+### License
+MIT License — see [LICENSE](LICENSE).
 
-**1.1**：
-- Fix the resource pack version number.
+### Authors
+- WBX0513
+- acoikonjac123
 
-**1.1-snapshot-4**：
-- "In transactions with master farmers, there is a 50% chance to purchase 8 peach crisp with 5 emerald." This restriction allows for 24 transactions.
+## 简体中文
 
-**1.1-snapshot-3**：
-- In a transaction with a master farmer, there is a 50% chance to purchase 8 peach crisp with 5 emerald.
-- Add peach crisp to the chests in villages, abandoned mines, dungeons, desert temples, and ancient cities.
+桃酥（Peach Crisp）是一个 Minecraft Fabric 模组，新增了**桃酥**与**金桃酥**两种食物，以及可放置的**桃酥礼盒**、合成配方、村民交易、箱子战利品和进度。
 
-**1.1-snapshot-2**：
-- Fixed the bug in the "Balanced Diet" challenge, which is now displayed normally.
+### 特性
 
-**1.1-snapshot-1**：
-- When obtaining the pink flower cluster, the Peach Crisp will be displayed in the recipe book.
+**桃酥**
+- 恢复 4 点饥饿值、6 点饱和度。
+- 食用后获得生命恢复 II，持续 3 秒。
+- 由 4 个粉红色花簇和 1 个曲奇合成，产出 2 个。
 
-**1.0**：
-- Upon obtaining Peach Crisp, the progress "Peach Crisp!" is achieved, which is inherited from "Husbandry".
-- Add peach crisp to the "balanced diet" advancement. (There is a bug that prevents this challenge from being displayed.)
+**金桃酥**
+- 恢复 8 点饥饿值、12 点饱和度，饱食时也能食用。
+- 食用后获得急迫 II（3:00）、抗性提升 I（1:00）和生命恢复 II（0:10）。
+- 合成方式类似金苹果，中间放桃酥，产出 1 个。
 
-**1.0-snapshot-2**：
-- Optimized the texture mapping.
+**桃酥礼盒**
+- 包括桃酥礼盒、打开的桃酥礼盒和礼盒盖。
+- 可将礼盒放置在世界中，右键盖上或取下盒盖，并带有专属音效和字幕。
 
-**1.0-snapshot-1**：
-- Add peach crisp, and combine two peach crisp with four pink petals and one cookie.
-- Consuming it will grant 3 seconds of regeneration II.
+**世界内容**
+- **箱子战利品：** 地牢、废弃矿井、沙漠神殿、古城和村庄的箱子中会出现桃酥；废弃传送门的箱子中会出现金桃酥。
+- **村民交易：** 大师级农夫以 5 个绿宝石出售 8 个桃酥（限 24 次）。
+- **进度：** 新增进度“桃酥！”（获得任意一种桃酥即可解锁），两种桃酥也都计入“均衡饮食”。
+- **本地化：** 支持 30 种语言。
 
----
+### 环境要求
+- Minecraft 26.4.1
+- Fabric Loader 0.20.1 或更高
+- Fabric API
+- 其它 Minecraft 版本可在 Modrinth 的版本列表中下载。
 
-#### 为我的世界新增了两款食物：桃酥和金桃酥。
+### 安装
+1. 为 Minecraft 26.4.1 安装 Fabric Loader。
+2. 下载 Fabric API 和本模组，将两个 `.jar` 文件放入 `mods` 文件夹。
+3. 使用 Fabric 配置启动游戏。
 
-更新日志：
+### 从源码构建
+需要 JDK 25：
 
-**1.3-snapshot-1**：
-- 新增桃酥礼盒、打开的桃酥礼盒和礼盒盖。
-- 礼盒可以放置，右键可盖上或取下盒盖，并配有音效与字幕。
-- 为礼盒添加了 30 种语言的翻译。
-- 更新至 Minecraft 26.4.1 与 Fabric Loader 0.20.1。
-- 按照 Fabric 官方推荐的项目结构重新整理了源代码。
+```bash
+./gradlew build
+```
 
-**1.2.4**：
-- 修改了封面图标。
-- 向源代码里加入了问题汇报的链接。
+模组 jar 会生成在 `build/libs/`。如需重新生成配方、战利品表、进度和村民交易：
 
-**1.2.3**：
-- 修改了桃酥的饱和度。
+```bash
+./gradlew runDatagen
+```
 
-**1.2.2**：
-- 将“获得金桃酥”加入到“桃酥！”成就的获取方式中。
+### 链接
+- Modrinth：<https://modrinth.com/mod/peach-crisp>
+- 源码与问题反馈：<https://github.com/WBX0513/peach-crisp>
+- 更新日志：[CHANGELOG.md](CHANGELOG.md)
 
-**1.2.1**：
-- 将金桃酥加入到废弃传送门的箱子中。
+### 许可证
+MIT License，详见 [LICENSE](LICENSE)。
 
-**1.2**：
-- 加入了一些语言翻译。
-
-**1.2-pre-2**：
-- 对代码进行了优化和重构。
-- 加入了一些语言翻译。
-
-**1.2-pre-1**：
-- 修改了程序包名。
-
-**1.2-snapshot-7**：
-- 猪灵现在会被金桃酥吸引，但你无法用金桃酥和它们以物易物。
-- 如果猪灵拿走了你的金桃酥，它死后将掉落对应数量的金桃酥。
-
-**1.2-snapshot-6**：
-- 在“均衡饮食”中添加金桃酥。
-
-**1.2-snapshot-5**：
-- 修复了“桃酥！”成就无法获得及显示的Bug。
-
-**1.2-snapshot-4**：
-- 在代码中加入模组[首页](https://modrinth.com/mod/peach-crisp)。
-
-**1.2-snapshot-3**：
-- 在代码中添加acoikonjac123为另一个模组作者。
-
-**1.2-snapshot-2**：
-- 更改了桃酥和金桃酥的配方解锁方式。
-- 金桃酥解锁方式变更为：获得金锭或桃酥或金桃酥。
-- 桃酥解锁方式变更为：获得曲奇或粉红色花簇或桃酥。
-
-**1.2-snapshot-1**：
-- 加入金桃酥。
-- 金桃酥的合成配方和金苹果一样，只不过中间是桃酥。
-- 现在食用金桃酥可以回复 8 点饥饿值、12 饱和度，并获得急迫 II 3:00、抗性提升 I 1:00、生命恢复 II 0:10。
-
-**1.1**：
-- 修复资源包版本号。
-
-**1.1-snapshot-4**：
-- “在与大师级农夫的交易中，有50%的概率可以用5个绿宝石购买8个桃酥”这一项限制交易24次。
-
-**1.1-snapshot-3**：
-- 在与大师级农夫的交易中，有50%的概率可以用5个绿宝石购买8个桃酥。
-- 在村庄，废弃矿井，地牢，沙漠神殿和古城的箱子中添加桃酥。
-
-**1.1-snapshot-2**：
-- 修复了“均衡饮食”挑战的Bug，现在可以正常显示了。
-
-**1.1-snapshot-1**：
-- 在获得粉红色花簇时，桃酥会在配方书中显示。
-
-**1.0**：
-- 获得桃酥时达成进度“桃酥！”，这个进度继承自“农牧业”。
-- 在“均衡饮食”中添加桃酥。
-
-**1.0-snapshot-2**：
-- 优化了贴图。
-
-**1.0-snapshot-1**：
-- 加入桃酥，用4个粉红色花簇和一个曲奇合成两个桃酥。
-- 食用后会获得3秒生命恢复II。
+### 作者
+- WBX0513
+- acoikonjac123

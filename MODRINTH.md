@@ -1,0 +1,81 @@
+# Peach Crisp (桃酥)
+
+Peach Crisp is a Fabric mod for Minecraft that adds two new foods — **Peach Crisp** and **Golden Peach Crisp** — along with a placeable **Peach Crisp Gift Box**, new recipes, villager trades, chest loot and advancements.
+
+## Features
+
+**Peach Crisp**
+- Restores 4 hunger and 6 saturation, and grants Regeneration II for 3 seconds.
+- Crafted from 1 Cookie surrounded by 4 Pink Petals (yields 2).
+
+**Golden Peach Crisp**
+- Restores 8 hunger and 12 saturation, and can be eaten even when full.
+- Grants Haste II for 3:00, Resistance I for 1:00 and Regeneration II for 0:10.
+- Crafted like a Golden Apple, with a Peach Crisp in the center (yields 1).
+
+**Peach Crisp Gift Box**
+- Includes the Peach Crisp Gift Box, Opened Peach Crisp Gift Box and Gift Box Lid.
+- Place the gift box in the world; right-click to put the lid on or take it off, with custom sounds and subtitles.
+
+**World integration**
+- **Chest loot:** Peach Crisps appear in dungeon, abandoned mineshaft, desert pyramid, ancient city and village chests; Golden Peach Crisps appear in ruined portal chests.
+- **Trading:** Master-level Farmers sell 8 Peach Crisps for 5 Emeralds (up to 24 trades).
+- **Advancements:** "Peach Crisp!" (unlocked by obtaining either food) and both foods are included in "Balanced Diet".
+- **Localization:** 30 languages supported.
+
+## Requirements
+- Minecraft 26.4.1
+- Fabric Loader 0.20.1 or newer
+- Fabric API
+
+## Installation
+1. Install Fabric Loader for Minecraft 26.4.1.
+2. Download Fabric API and this mod, then place both `.jar` files in the `mods` folder.
+3. Launch the game with the Fabric profile.
+
+## Links
+- Source code: <https://github.com/WBX0513/peach-crisp>
+- Issues: <https://github.com/WBX0513/peach-crisp/issues>
+- Changelog: <https://github.com/WBX0513/peach-crisp/blob/main/CHANGELOG.md>
+
+---
+
+# 桃酥（Peach Crisp）
+
+桃酥是一个 Minecraft Fabric 模组，新增了**桃酥**与**金桃酥**两种食物，以及可放置的**桃酥礼盒**、合成配方、村民交易、箱子战利品和进度。
+
+## 特性
+
+**桃酥**
+- 恢复 4 点饥饿值、6 点饱和度，并给予 3 秒生命恢复 II。
+- 由 4 个粉红色花簇和 1 个曲奇合成，产出 2 个。
+
+**金桃酥**
+- 恢复 8 点饥饿值、12 点饱和度，饱食时也能食用。
+- 食用后获得急迫 II（3:00）、抗性提升 I（1:00）和生命恢复 II（0:10）。
+- 合成方式类似金苹果，中间放桃酥，产出 1 个。
+
+**桃酥礼盒**
+- 包括桃酥礼盒、打开的桃酥礼盒和礼盒盖。
+- 可将礼盒放置在世界中，右键盖上或取下盒盖，并带有专属音效和字幕。
+
+**世界内容**
+- **箱子战利品：** 地牢、废弃矿井、沙漠神殿、古城和村庄的箱子中会出现桃酥；废弃传送门的箱子中会出现金桃酥。
+- **村民交易：** 大师级农夫以 5 个绿宝石出售 8 个桃酥（限 24 次）。
+- **进度：** 新增进度“桃酥！”（获得任意一种桃酥即可解锁），两种桃酥也都计入“均衡饮食”。
+- **本地化：** 支持 30 种语言。
+
+## 环境要求
+- Minecraft 26.4.1
+- Fabric Loader 0.20.1 或更高
+- Fabric API
+
+## 安装
+1. 为 Minecraft 26.4.1 安装 Fabric Loader。
+2. 下载 Fabric API 和本模组，将两个 `.jar` 文件放入 `mods` 文件夹。
+3. 使用 Fabric 配置启动游戏。
+
+## 链接
+- 源码：<https://github.com/WBX0513/peach-crisp>
+- 问题反馈：<https://github.com/WBX0513/peach-crisp/issues>
+- 更新日志：<https://github.com/WBX0513/peach-crisp/blob/main/CHANGELOG.md>
