@@ -2,5 +2,11 @@
   "item.peach-crisp.peach_crisp": "Biscoito de noz",
   "item.peach-crisp.golden_peach_crisp": "Biscoito de noz dourado",
   "advancement.peach-crisp.peach_crisp.title": "Biscoito de noz!",
-  "advancement.peach-crisp.peach_crisp.description": "Obter um pedaço de biscoito de noz"
+  "advancement.peach-crisp.peach_crisp.description": "Obter um pedaço de biscoito de noz",
+  "block.peach-crisp.gift_box": "Caixa de presente de biscoito de noz",
+  "block.peach-crisp.gift_box_open": "Caixa de presente de biscoito de noz aberta",
+  "item.peach-crisp.gift_box_lid": "Tampa da caixa de presente",
+  "itemGroup.peach-crisp.peach_crisp": "Biscoito de noz",
+  "subtitles.peach-crisp.gift_box_open": "A caixa de presente abre",
+  "subtitles.peach-crisp.gift_box_close": "A caixa de presente fecha"
 }

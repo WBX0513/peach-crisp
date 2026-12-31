@@ -2,5 +2,11 @@
   "item.peach-crisp.peach_crisp": "Crocant cu nuci",
   "item.peach-crisp.golden_peach_crisp": "Crocant auriu cu nuci",
   "advancement.peach-crisp.peach_crisp.title": "Crocant cu nuci!",
-  "advancement.peach-crisp.peach_crisp.description": "Obține un crocant cu nuci"
+  "advancement.peach-crisp.peach_crisp.description": "Obține un crocant cu nuci",
+  "block.peach-crisp.gift_box": "Cutie cadou cu crocant cu nuci",
+  "block.peach-crisp.gift_box_open": "Cutie cadou deschisă cu crocant cu nuci",
+  "item.peach-crisp.gift_box_lid": "Capacul cutiei cadou",
+  "itemGroup.peach-crisp.peach_crisp": "Crocant cu nuci",
+  "subtitles.peach-crisp.gift_box_open": "Cutia cadou se deschide",
+  "subtitles.peach-crisp.gift_box_close": "Cutia cadou se închide"
 }

@@ -2,5 +2,11 @@
   "item.peach-crisp.peach_crisp": "Notenkoekje",
   "item.peach-crisp.golden_peach_crisp": "Gouden notenkoekje",
   "advancement.peach-crisp.peach_crisp.title": "Notenkoekje!",
-  "advancement.peach-crisp.peach_crisp.description": "Een stukje notenkoekje krijgen"
+  "advancement.peach-crisp.peach_crisp.description": "Een stukje notenkoekje krijgen",
+  "block.peach-crisp.gift_box": "Notenkoekjes-cadeaudoosje",
+  "block.peach-crisp.gift_box_open": "Geopend notenkoekjes-cadeaudoosje",
+  "item.peach-crisp.gift_box_lid": "Deksel van cadeaudoosje",
+  "itemGroup.peach-crisp.peach_crisp": "Notenkoekjes",
+  "subtitles.peach-crisp.gift_box_open": "Cadeaudoosje gaat open",
+  "subtitles.peach-crisp.gift_box_close": "Cadeaudoosje gaat dicht"
 }

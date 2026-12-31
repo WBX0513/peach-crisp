@@ -1,0 +1,13 @@
+{
+  "gives": {
+    "count": 8,
+    "id": "peach-crisp:peach_crisp"
+  },
+  "max_uses": 24,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 5,
+    "id": "minecraft:emerald"
+  },
+  "xp": 30
+}

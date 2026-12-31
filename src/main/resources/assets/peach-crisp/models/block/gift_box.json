@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "peach-crisp:block/gift_box_lid_top",
+    "side": "peach-crisp:block/gift_box_side",
+    "inside": "peach-crisp:block/gift_box_top",
+    "bottom": "peach-crisp:block/gift_box_bottom",
+    "lid_top": "peach-crisp:block/gift_box_lid_top",
+    "lid_side": "peach-crisp:block/gift_box_lid_side",
+    "lid_bottom": "peach-crisp:block/gift_box_lid_bottom"
+  },
+  "elements": [
+    {
+      "from": [1, 0, 1],
+      "to": [15, 10, 15],
+      "faces": {
+        "north": { "texture": "#side", "uv": [0, 6, 16, 16] },
+        "south": { "texture": "#side", "uv": [0, 6, 16, 16] },
+        "west": { "texture": "#side", "uv": [0, 6, 16, 16] },
+        "east": { "texture": "#side", "uv": [0, 6, 16, 16] },
+        "up": { "texture": "#inside", "uv": [1, 1, 15, 15] },
+        "down": { "texture": "#bottom", "uv": [0, 0, 16, 16] }
+      }
+    },
+    {
+      "from": [0, 10, 0],
+      "to": [16, 14, 16],
+      "faces": {
+        "north": { "texture": "#lid_side", "uv": [0, 0, 16, 4] },
+        "south": { "texture": "#lid_side", "uv": [0, 0, 16, 4] },
+        "west": { "texture": "#lid_side", "uv": [0, 0, 16, 4] },
+        "east": { "texture": "#lid_side", "uv": [0, 0, 16, 4] },
+        "up": { "texture": "#lid_top", "uv": [0, 0, 16, 16] },
+        "down": { "texture": "#lid_bottom", "uv": [0, 0, 16, 16] }
+      }
+    }
+  ]
+}

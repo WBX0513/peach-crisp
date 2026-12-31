@@ -2,5 +2,11 @@
   "item.peach-crisp.peach_crisp": "Nötkex",
   "item.peach-crisp.golden_peach_crisp": "Gyllene nötkex",
   "advancement.peach-crisp.peach_crisp.title": "Nötkex!",
-  "advancement.peach-crisp.peach_crisp.description": "Få en bit nötkex"
+  "advancement.peach-crisp.peach_crisp.description": "Få en bit nötkex",
+  "block.peach-crisp.gift_box": "Presentask med nötkex",
+  "block.peach-crisp.gift_box_open": "Öppen presentask med nötkex",
+  "item.peach-crisp.gift_box_lid": "Lock till presentask",
+  "itemGroup.peach-crisp.peach_crisp": "Nötkex",
+  "subtitles.peach-crisp.gift_box_open": "Presentasken öppnas",
+  "subtitles.peach-crisp.gift_box_close": "Presentasken stängs"
 }

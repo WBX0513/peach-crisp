@@ -2,5 +2,11 @@
   "item.peach-crisp.peach_crisp": "Diós ropogós",
   "item.peach-crisp.golden_peach_crisp": "Arany diós ropogós",
   "advancement.peach-crisp.peach_crisp.title": "Diós ropogós!",
-  "advancement.peach-crisp.peach_crisp.description": "Szerezz egy diós ropogóst"
+  "advancement.peach-crisp.peach_crisp.description": "Szerezz egy diós ropogóst",
+  "block.peach-crisp.gift_box": "Diós ropogós ajándékdoboz",
+  "block.peach-crisp.gift_box_open": "Kinyitott diós ropogós ajándékdoboz",
+  "item.peach-crisp.gift_box_lid": "Ajándékdoboz fedele",
+  "itemGroup.peach-crisp.peach_crisp": "Diós ropogós",
+  "subtitles.peach-crisp.gift_box_open": "Az ajándékdoboz kinyílik",
+  "subtitles.peach-crisp.gift_box_close": "Az ajándékdoboz bezárul"
 }

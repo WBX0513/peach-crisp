@@ -15,13 +15,16 @@
   "environment": "*",
   "entrypoints": {
     "fabric-datagen": [
-      "net.ygreenmc.mods.peachcrisp.client.PeachCrispDataGenerator"
+      "net.ygreenmc.mods.peachcrisp.client.datagen.PeachCrispDataGenerator"
     ],
     "client": [
       "net.ygreenmc.mods.peachcrisp.client.PeachCrispClient"
     ],
     "main": [
-      "net.ygreenmc.mods.peachcrisp.PeachCrisp"
+      "net.ygreenmc.mods.peachcrisp.PeachCrisp",
+      "net.ygreenmc.mods.peachcrisp.block.PeachCrispBlocks",
+      "net.ygreenmc.mods.peachcrisp.item.PeachCrispItems",
+      "net.ygreenmc.mods.peachcrisp.sound.PeachCrispSounds"
     ]
   },
   "mixins": [

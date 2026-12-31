@@ -2,5 +2,11 @@
   "item.peach-crisp.peach_crisp": "Ciastko orzechowe",
   "item.peach-crisp.golden_peach_crisp": "Złote ciastko orzechowe",
   "advancement.peach-crisp.peach_crisp.title": "Ciastko orzechowe!",
-  "advancement.peach-crisp.peach_crisp.description": "Zdobyć kawałek ciastka orzechowego"
+  "advancement.peach-crisp.peach_crisp.description": "Zdobyć kawałek ciastka orzechowego",
+  "block.peach-crisp.gift_box": "Pudełko prezentowe z ciastkiem orzechowym",
+  "block.peach-crisp.gift_box_open": "Otwarte pudełko prezentowe z ciastkiem orzechowym",
+  "item.peach-crisp.gift_box_lid": "Pokrywka pudełka prezentowego",
+  "itemGroup.peach-crisp.peach_crisp": "Ciastko orzechowe",
+  "subtitles.peach-crisp.gift_box_open": "Pudełko prezentowe otwiera się",
+  "subtitles.peach-crisp.gift_box_close": "Pudełko prezentowe zamyka się"
 }

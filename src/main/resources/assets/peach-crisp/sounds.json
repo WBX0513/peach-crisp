@@ -1,0 +1,15 @@
+{
+  "block.gift_box.open": {
+    "subtitle": "subtitles.peach-crisp.gift_box_open",
+    "sounds": [
+      "minecraft:block/barrel/open1",
+      "minecraft:block/barrel/open2"
+    ]
+  },
+  "block.gift_box.close": {
+    "subtitle": "subtitles.peach-crisp.gift_box_close",
+    "sounds": [
+      "minecraft:block/barrel/close"
+    ]
+  }
+}

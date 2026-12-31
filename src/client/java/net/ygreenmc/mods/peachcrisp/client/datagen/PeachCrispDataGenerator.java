@@ -1,4 +1,4 @@
-package net.ygreenmc.mods.peachcrisp.client;
+package net.ygreenmc.mods.peachcrisp.client.datagen;
 
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -8,6 +8,7 @@ import java.util.concurrent.CompletableFuture;
 import java.util.function.BiConsumer;
 import java.util.function.Consumer;
 
+import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
@@ -18,6 +19,7 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricCodecDataProvider;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
 
+import net.minecraft.SharedConstants;
 import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
 import net.minecraft.advancements.Advancement;
@@ -25,10 +27,11 @@ import net.minecraft.advancements.AdvancementHolder;
 import net.minecraft.advancements.AdvancementRequirements;
 import net.minecraft.advancements.AdvancementRewards;
 import net.minecraft.advancements.AdvancementType;
-import net.minecraft.advancements.criterion.InventoryChangeTrigger;
+import net.minecraft.advancements.triggers.InventoryChangeTrigger;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.HolderSet;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.data.recipes.RecipeBuilder;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
@@ -36,6 +39,8 @@ import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.server.packs.PackType;
+import net.minecraft.server.packs.metadata.pack.PackFormat;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.ItemStackTemplate;
@@ -47,11 +52,12 @@ import net.minecraft.world.item.crafting.ShapedRecipePattern;
 import net.minecraft.world.item.trading.TradeCost;
 import net.minecraft.world.item.trading.TradeSet;
 import net.minecraft.world.item.trading.VillagerTrade;
-import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 
 import org.jspecify.annotations.NullMarked;
 
 import net.ygreenmc.mods.peachcrisp.PeachCrisp;
+import net.ygreenmc.mods.peachcrisp.item.ModItems;
 
 @NullMarked
 public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
@@ -86,12 +92,15 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
         }
 
         @Override
-        protected RecipeProvider createRecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
-            return new RecipeProvider(registries, output) {
+        protected RecipeProvider createRecipeProvider(
+                HolderLookup.Provider registries,
+                BootstrapContext<Recipe<?>> recipes,
+                BootstrapContext<Advancement> advancements) {
+            return new RecipeProvider(recipes, advancements) {
                 @Override
                 public void buildRecipes() {
-                    shapedPeachCrisp(output);
-                    shapedGoldenPeachCrisp(output);
+                    shapedPeachCrisp(this.output);
+                    shapedGoldenPeachCrisp(this.output);
                 }
             };
         }
@@ -112,13 +121,13 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
                 RecipeBuilder.createCraftingCommonInfo(true),
                 RecipeBuilder.createCraftingBookInfo(RecipeCategory.FOOD, null),
                 ShapedRecipePattern.of(keyed, List.of(" # ", "#X#", " # ")),
-                new ItemStackTemplate(PeachCrisp.PEACH_CRISP, 2)
+                new ItemStackTemplate(ModItems.PEACH_CRISP, 2)
             );
 
             AdvancementHolder advancement = output.advancement()
                 .addCriterion("has_pink_petals", InventoryChangeTrigger.TriggerInstance.hasItems(Items.PINK_PETALS))
                 .addCriterion("has_cookie", InventoryChangeTrigger.TriggerInstance.hasItems(Items.COOKIE))
-                .addCriterion("has_peach_crisp", InventoryChangeTrigger.TriggerInstance.hasItems(PeachCrisp.PEACH_CRISP))
+                .addCriterion("has_peach_crisp", InventoryChangeTrigger.TriggerInstance.hasItems(ModItems.PEACH_CRISP))
                 .requirements(AdvancementRequirements.Strategy.AND)
                 .rewards(AdvancementRewards.Builder.recipe(key).build())
                 .build(modId("recipe/peach_crisp"));
@@ -131,19 +140,19 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
 
             Map<Character, Ingredient> keyed = new LinkedHashMap<>();
             keyed.put('#', Ingredient.of(Items.GOLD_INGOT));
-            keyed.put('X', Ingredient.of(PeachCrisp.PEACH_CRISP));
+            keyed.put('X', Ingredient.of(ModItems.PEACH_CRISP));
 
             ShapedRecipe recipe = new ShapedRecipe(
                 RecipeBuilder.createCraftingCommonInfo(true),
                 RecipeBuilder.createCraftingBookInfo(RecipeCategory.FOOD, null),
                 ShapedRecipePattern.of(keyed, List.of("###", "#X#", "###")),
-                new ItemStackTemplate(PeachCrisp.GOLDEN_PEACH_CRISP, 1)
+                new ItemStackTemplate(ModItems.GOLDEN_PEACH_CRISP, 1)
             );
 
             AdvancementHolder advancement = output.advancement()
                 .addCriterion("has_gold_ingot", InventoryChangeTrigger.TriggerInstance.hasItems(Items.GOLD_INGOT))
-                .addCriterion("has_golden_peach_crisp", InventoryChangeTrigger.TriggerInstance.hasItems(PeachCrisp.GOLDEN_PEACH_CRISP))
-                .addCriterion("has_peach_crisp", InventoryChangeTrigger.TriggerInstance.hasItems(PeachCrisp.PEACH_CRISP))
+                .addCriterion("has_golden_peach_crisp", InventoryChangeTrigger.TriggerInstance.hasItems(ModItems.GOLDEN_PEACH_CRISP))
+                .addCriterion("has_peach_crisp", InventoryChangeTrigger.TriggerInstance.hasItems(ModItems.PEACH_CRISP))
                 .requirements(AdvancementRequirements.Strategy.AND)
                 .rewards(AdvancementRewards.Builder.recipe(key).build())
                 .build(modId("recipe/golden_peach_crisp"));
@@ -164,17 +173,16 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
                 Advancement.Builder.advancement()
                     .parent(createPlaceholder(Identifier.fromNamespaceAndPath("minecraft", "husbandry/root")))
                     .display(
-                        PeachCrisp.PEACH_CRISP,
+                        ModItems.PEACH_CRISP,
                         Component.translatable("advancement.peach-crisp.peach_crisp.title"),
                         Component.translatable("advancement.peach-crisp.peach_crisp.description"),
-                        null,
                         AdvancementType.TASK,
                         true,
                         true,
                         false
                     )
-                    .addCriterion("has_peach_crisp", InventoryChangeTrigger.TriggerInstance.hasItems(PeachCrisp.PEACH_CRISP))
-                    .addCriterion("has_golden_peach_crisp", InventoryChangeTrigger.TriggerInstance.hasItems(PeachCrisp.GOLDEN_PEACH_CRISP))
+                    .addCriterion("has_peach_crisp", InventoryChangeTrigger.TriggerInstance.hasItems(ModItems.PEACH_CRISP))
+                    .addCriterion("has_golden_peach_crisp", InventoryChangeTrigger.TriggerInstance.hasItems(ModItems.GOLDEN_PEACH_CRISP))
                     .requirements(AdvancementRequirements.Strategy.OR)
                     .build(modId("peach_crisp"))
             );
@@ -204,15 +212,13 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
         protected void configure(BiConsumer<Identifier, VillagerTrade> provider, HolderLookup.Provider registryLookup) {
             provider.accept(
                 modId("farmer/5/emerald_peach_crisp"),
-                new VillagerTrade(
+                VillagerTrade.builder(
                     new TradeCost(Items.EMERALD, 5),
-                    new ItemStackTemplate(PeachCrisp.PEACH_CRISP, 8),
+                    new ItemStackTemplate(ModItems.PEACH_CRISP, 8),
                     24,
                     30,
-                    0.05f,
-                    Optional.empty(),
-                    List.of()
-                )
+                    0.05f
+                ).build()
             );
         }
 
@@ -261,7 +267,7 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
                 Identifier.fromNamespaceAndPath("minecraft", "farmer/level_5"),
                 new TradeSet(
                     farmerLevel5,
-                    ConstantValue.exactly(1),
+                    ContextIntProviders.exactly(1),
                     false,
                     Optional.of(Identifier.fromNamespaceAndPath("minecraft", "trade_set/farmer/level_5"))
                 )
@@ -278,9 +284,19 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
 
         @Override
         public CompletableFuture<?> run(CachedOutput cache) {
+            // This built-in pack only contains data/ (villager trades), so Fabric loads it as a data pack
+            // and its metadata has to declare the data pack format, not the resource pack one.
+            // Since format 81+, pack_format is replaced by the mandatory min_format/max_format pair.
+            PackFormat dataFormat = SharedConstants.getCurrentVersion().packVersion(PackType.SERVER_DATA);
+
+            JsonArray minFormat = new JsonArray();
+            minFormat.add(dataFormat.major());
+            minFormat.add(dataFormat.minor());
+
             JsonObject packInfo = new JsonObject();
             packInfo.addProperty("description", "Peach Crisp Villager Trades");
-            packInfo.addProperty("pack_format", 84);
+            packInfo.add("min_format", minFormat);
+            packInfo.addProperty("max_format", dataFormat.major());
 
             JsonObject root = new JsonObject();
             root.add("pack", packInfo);
@@ -290,7 +306,7 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
 
         @Override
         public String getName() {
-                return "Peach Crisp Pack Metadata";
-            }
+            return "Peach Crisp Pack Metadata";
+        }
     }
 }

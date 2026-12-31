@@ -2,5 +2,11 @@
   "item.peach-crisp.peach_crisp": "Kuih rangup walnut",
   "item.peach-crisp.golden_peach_crisp": "Kuih rangup walnut emas",
   "advancement.peach-crisp.peach_crisp.title": "Kuih rangup walnut!",
-  "advancement.peach-crisp.peach_crisp.description": "Dapatkan sekeping kuih rangup walnut"
+  "advancement.peach-crisp.peach_crisp.description": "Dapatkan sekeping kuih rangup walnut",
+  "block.peach-crisp.gift_box": "Kotak hadiah kuih rangup walnut",
+  "block.peach-crisp.gift_box_open": "Kotak hadiah kuih rangup walnut terbuka",
+  "item.peach-crisp.gift_box_lid": "Penutup kotak hadiah",
+  "itemGroup.peach-crisp.peach_crisp": "Kuih rangup walnut",
+  "subtitles.peach-crisp.gift_box_open": "Kotak hadiah dibuka",
+  "subtitles.peach-crisp.gift_box_close": "Kotak hadiah ditutup"
 }

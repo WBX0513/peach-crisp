@@ -1,6 +1,12 @@
 {
-  "item.peach-crisp.peach_crisp": "Walnut Crisp",
-  "item.peach-crisp.golden_peach_crisp": "Golden Walnut Crisp",
-  "advancement.peach-crisp.peach_crisp.title": "Walnut Crisp!",
-  "advancement.peach-crisp.peach_crisp.description": "Obtain a Walnut Crisp"
+  "item.peach-crisp.peach_crisp": "Peach Crisp",
+  "item.peach-crisp.golden_peach_crisp": "Golden Peach Crisp",
+  "advancement.peach-crisp.peach_crisp.title": "Peach Crisp!",
+  "advancement.peach-crisp.peach_crisp.description": "Obtain a Peach Crisp",
+  "block.peach-crisp.gift_box": "Peach Crisp Gift Box",
+  "block.peach-crisp.gift_box_open": "Opened Peach Crisp Gift Box",
+  "item.peach-crisp.gift_box_lid": "Gift Box Lid",
+  "itemGroup.peach-crisp.peach_crisp": "Peach Crisp",
+  "subtitles.peach-crisp.gift_box_open": "Gift box opens",
+  "subtitles.peach-crisp.gift_box_close": "Gift box closes"
 }

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "minecraft:gold_ingot",
+    "X": "peach-crisp:peach_crisp"
+  },
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "result": {
+    "id": "peach-crisp:golden_peach_crisp"
+  }
+}

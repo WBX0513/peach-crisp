@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "peach-crisp:block/gift_box_side",
+    "side": "peach-crisp:block/gift_box_side",
+    "inside": "peach-crisp:block/gift_box_top",
+    "bottom": "peach-crisp:block/gift_box_bottom"
+  },
+  "elements": [
+    {
+      "from": [1, 0, 1],
+      "to": [15, 10, 15],
+      "faces": {
+        "north": { "texture": "#side", "uv": [0, 6, 16, 16] },
+        "south": { "texture": "#side", "uv": [0, 6, 16, 16] },
+        "west": { "texture": "#side", "uv": [0, 6, 16, 16] },
+        "east": { "texture": "#side", "uv": [0, 6, 16, 16] },
+        "up": { "texture": "#inside", "uv": [1, 1, 15, 15] },
+        "down": { "texture": "#bottom", "uv": [0, 0, 16, 16] }
+      }
+    }
+  ]
+}

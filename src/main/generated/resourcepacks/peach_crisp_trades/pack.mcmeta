@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "Peach Crisp Villager Trades",
+    "max_format": 129,
+    "min_format": [
+      129,
+      0
+    ]
+  }
+}

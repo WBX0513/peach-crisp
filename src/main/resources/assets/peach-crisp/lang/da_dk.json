@@ -2,5 +2,11 @@
   "item.peach-crisp.peach_crisp": "Nøddekiks",
   "item.peach-crisp.golden_peach_crisp": "Gylden nøddekiks",
   "advancement.peach-crisp.peach_crisp.title": "Nøddekiks!",
-  "advancement.peach-crisp.peach_crisp.description": "Få et stykke nøddekiks"
+  "advancement.peach-crisp.peach_crisp.description": "Få et stykke nøddekiks",
+  "block.peach-crisp.gift_box": "Gaveæske med nøddekiks",
+  "block.peach-crisp.gift_box_open": "Åben gaveæske med nøddekiks",
+  "item.peach-crisp.gift_box_lid": "Låg til gaveæske",
+  "itemGroup.peach-crisp.peach_crisp": "Nøddekiks",
+  "subtitles.peach-crisp.gift_box_open": "Gaveæsken åbnes",
+  "subtitles.peach-crisp.gift_box_close": "Gaveæsken lukkes"
 }

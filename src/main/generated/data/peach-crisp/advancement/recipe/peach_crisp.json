@@ -1,0 +1,51 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cookie": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:cookie"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_peach_crisp": {
+      "conditions": {
+        "items": [
+          {
+            "items": "peach-crisp:peach_crisp"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_pink_petals": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:pink_petals"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_pink_petals"
+    ],
+    [
+      "has_cookie"
+    ],
+    [
+      "has_peach_crisp"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "peach-crisp:peach_crisp"
+    ]
+  }
+}

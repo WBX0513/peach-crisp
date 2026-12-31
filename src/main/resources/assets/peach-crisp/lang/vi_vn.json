@@ -2,5 +2,11 @@
   "item.peach-crisp.peach_crisp": "Bánh giòn óc chó",
   "item.peach-crisp.golden_peach_crisp": "Bánh giòn óc chó vàng",
   "advancement.peach-crisp.peach_crisp.title": "Bánh giòn óc chó!",
-  "advancement.peach-crisp.peach_crisp.description": "Nhận một chiếc bánh giòn óc chó"
+  "advancement.peach-crisp.peach_crisp.description": "Nhận một chiếc bánh giòn óc chó",
+  "block.peach-crisp.gift_box": "Hộp quà bánh giòn óc chó",
+  "block.peach-crisp.gift_box_open": "Hộp quà bánh giòn óc chó đã mở",
+  "item.peach-crisp.gift_box_lid": "Nắp hộp quà",
+  "itemGroup.peach-crisp.peach_crisp": "Bánh giòn óc chó",
+  "subtitles.peach-crisp.gift_box_open": "Hộp quà mở ra",
+  "subtitles.peach-crisp.gift_box_close": "Hộp quà đóng lại"
 }

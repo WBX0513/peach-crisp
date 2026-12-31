@@ -2,5 +2,11 @@
   "item.peach-crisp.peach_crisp": "Sablé aux noix",
   "item.peach-crisp.golden_peach_crisp": "Sablé aux noix doré",
   "advancement.peach-crisp.peach_crisp.title": "Sablé aux noix !",
-  "advancement.peach-crisp.peach_crisp.description": "Obtenir un morceau de sablé aux noix"
+  "advancement.peach-crisp.peach_crisp.description": "Obtenir un morceau de sablé aux noix",
+  "block.peach-crisp.gift_box": "Boîte cadeau de sablé aux noix",
+  "block.peach-crisp.gift_box_open": "Boîte cadeau de sablé aux noix ouverte",
+  "item.peach-crisp.gift_box_lid": "Couvercle de boîte cadeau",
+  "itemGroup.peach-crisp.peach_crisp": "Sablé aux noix",
+  "subtitles.peach-crisp.gift_box_open": "La boîte cadeau s'ouvre",
+  "subtitles.peach-crisp.gift_box_close": "La boîte cadeau se ferme"
 }
