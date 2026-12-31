@@ -9,12 +9,10 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.ygreenmc.mods.peachcrisp.PeachCrisp;
 import net.ygreenmc.mods.peachcrisp.block.custom.GiftBoxBlock;
 
-/** 方块注册。 */
 public final class ModBlocks {
 
-    /** 礼盒（封装状态）。 */
     public static final Block GIFT_BOX = register("gift_box");
-    /** 打开的礼盒（只有盒身）。 */
+
     public static final Block GIFT_BOX_OPEN = register("gift_box_open");
 
     private ModBlocks() {
@@ -33,7 +31,6 @@ public final class ModBlocks {
                 .noOcclusion();
     }
 
-    /** 触发本类的静态初始化。 */
     public static void initialize() {
     }
 }

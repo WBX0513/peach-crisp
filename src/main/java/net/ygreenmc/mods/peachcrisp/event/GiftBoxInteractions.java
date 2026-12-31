@@ -48,9 +48,7 @@ public final class GiftBoxInteractions {
             return InteractionResult.SUCCESS;
         }
 
-        if (state.is(ModBlocks.GIFT_BOX)
-//                && !held.is(ModItems.GIFT_BOX_LID)
-                && !player.isSecondaryUseActive()) {
+        if (state.is(ModBlocks.GIFT_BOX) && !player.isSecondaryUseActive()) {
             if (!level.isClientSide()) {
                 level.setBlockAndUpdate(pos, ModBlocks.GIFT_BOX_OPEN.defaultBlockState());
                 player.getInventory().placeItemBackInInventory(new ItemStack(ModItems.GIFT_BOX_LID), Prediction.SERVER_ONLY);

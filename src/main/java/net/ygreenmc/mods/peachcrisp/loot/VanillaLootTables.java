@@ -12,7 +12,6 @@ import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntPr
 
 import net.ygreenmc.mods.peachcrisp.item.ModItems;
 
-/** 往原版箱子战利品里塞桃酥。 */
 public final class VanillaLootTables {
 
     private VanillaLootTables() {

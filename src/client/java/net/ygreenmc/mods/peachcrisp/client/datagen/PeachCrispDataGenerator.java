@@ -284,9 +284,7 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
 
         @Override
         public CompletableFuture<?> run(CachedOutput cache) {
-            // This built-in pack only contains data/ (villager trades), so Fabric loads it as a data pack
-            // and its metadata has to declare the data pack format, not the resource pack one.
-            // Since format 81+, pack_format is replaced by the mandatory min_format/max_format pair.
+
             PackFormat dataFormat = SharedConstants.getCurrentVersion().packVersion(PackType.SERVER_DATA);
 
             JsonArray minFormat = new JsonArray();
