@@ -4,6 +4,12 @@ All notable changes to Peach Crisp are documented in this file. See [README.md](
 
 ## English
 
+**1.3-snapshot-2**：
+- Add a crafting recipe for the Peach Crisp Gift Box (7 Paper, 1 Red Dye and 1 String).
+- Add string sealing and shears unsealing for the gift box.
+- Add the Sealed Peach Crisp Gift Box, with new sounds, subtitles and a hint message.
+- Add translations for the new gift box features in 30 languages.
+
 **1.3-snapshot-1**：
 - Add the Peach Crisp Gift Box, Opened Peach Crisp Gift Box and Gift Box Lid.
 - The gift box can be placed; right-click to put on or take off the lid, with sound effects and subtitles.
@@ -88,6 +94,12 @@ All notable changes to Peach Crisp are documented in this file. See [README.md](
 - Eating it grants Regeneration II for 3 seconds.
 
 ## 简体中文
+
+**1.3-snapshot-2**：
+- 新增桃酥礼盒的合成配方（7 张纸、1 个红色染料和 1 根线）。
+- 新增用线封缄礼盒、用剪刀拆封礼盒的交互。
+- 新增「封缄的桃酥礼盒」方块，以及对应的音效、字幕和拆封提示。
+- 为新的礼盒内容补齐 30 种语言翻译。
 
 **1.3-snapshot-1**：
 - 新增桃酥礼盒、打开的桃酥礼盒和礼盒盖。
