@@ -1,3 +1,9 @@
 {
-  "parent": "peach-crisp:block/gift_box"
+  "parent": "peach-crisp:block/gift_box",
+  "textures": {
+    "particle": "peach-crisp:block/gift_box_sealed_lid_top",
+    "side": "peach-crisp:block/gift_box_sealed_side",
+    "lid_top": "peach-crisp:block/gift_box_sealed_lid_top",
+    "lid_side": "peach-crisp:block/gift_box_sealed_lid_side"
+  }
 }

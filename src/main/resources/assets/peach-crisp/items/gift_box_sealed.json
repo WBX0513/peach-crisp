@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "peach-crisp:item/gift_box"
+    "model": "peach-crisp:item/gift_box_sealed"
   }
 }
