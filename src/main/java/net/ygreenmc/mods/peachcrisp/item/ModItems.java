@@ -61,8 +61,6 @@ public final class ModItems {
 
     public static final Item GIFT_BOX_OPEN = registerBlockItem("gift_box_open", ModBlocks.GIFT_BOX_OPEN);
 
-    public static final Item GIFT_BOX_SEALED = registerBlockItem("gift_box_sealed", ModBlocks.GIFT_BOX_SEALED);
-
     public static final Item GIFT_BOX_LID = register("gift_box_lid", Item::new);
 
     public static final ResourceKey<CreativeModeTab> PEACH_CRISP_TAB_KEY = ResourceKey.create(
@@ -94,7 +92,6 @@ public final class ModItems {
                             output.accept(GOLDEN_PEACH_CRISP);
                             output.accept(GIFT_BOX);
                             output.accept(GIFT_BOX_OPEN);
-                            output.accept(GIFT_BOX_SEALED);
                             output.accept(GIFT_BOX_LID);
                         })
                         .build());

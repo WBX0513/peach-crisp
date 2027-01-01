@@ -5,7 +5,6 @@
   "advancement.peach-crisp.peach_crisp.description": "ピーチクリスプを手に入れる",
   "block.peach-crisp.gift_box": "ピーチクリスプのギフトボックス",
   "block.peach-crisp.gift_box_open": "開いたピーチクリスプのギフトボックス",
-  "block.peach-crisp.gift_box_sealed": "封じられたピーチクリスプのギフトボックス",
   "item.peach-crisp.gift_box_lid": "ギフトボックスのふた",
   "itemGroup.peach-crisp.peach_crisp": "ピーチクリスプ",
   "subtitles.peach-crisp.gift_box_open": "ギフトボックスが開く",

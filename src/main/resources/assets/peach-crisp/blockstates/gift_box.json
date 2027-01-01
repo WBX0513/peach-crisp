@@ -1,7 +1,10 @@
 {
   "variants": {
-    "": {
+    "sealed=false": {
       "model": "peach-crisp:block/gift_box"
+    },
+    "sealed=true": {
+      "model": "peach-crisp:block/gift_box_sealed"
     }
   }
 }
