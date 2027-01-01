@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Gaveæsken lukkes",
   "subtitles.peach-crisp.gift_box_seal": "Gaveæsken forsegles",
   "subtitles.peach-crisp.gift_box_unseal": "Forseglingen på gaveæsken brydes",
-  "message.peach-crisp.gift_box_sealed": "Brug en saks til at åbne gaveæsken"
+  "message.peach-crisp.gift_box_sealed": "Brug en saks til at åbne gaveæsken",
+  "jade.peach-crisp.gift_box_sealed": "Forseglet",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Forseglingsstatus for gaveæsken"
 }

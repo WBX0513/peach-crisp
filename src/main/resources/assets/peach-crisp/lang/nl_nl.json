@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Cadeaudoosje gaat dicht",
   "subtitles.peach-crisp.gift_box_seal": "Cadeaudoosje wordt verzegeld",
   "subtitles.peach-crisp.gift_box_unseal": "Cadeaudoosje wordt ontzegeld",
-  "message.peach-crisp.gift_box_sealed": "Gebruik een schaar om het cadeaudoosje te openen"
+  "message.peach-crisp.gift_box_sealed": "Gebruik een schaar om het cadeaudoosje te openen",
+  "jade.peach-crisp.gift_box_sealed": "Verzegeld",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Verzegelingsstatus van cadeaudoosje"
 }

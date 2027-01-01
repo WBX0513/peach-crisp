@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Pudełko prezentowe zamyka się",
   "subtitles.peach-crisp.gift_box_seal": "Pudełko prezentowe zostaje zapieczętowane",
   "subtitles.peach-crisp.gift_box_unseal": "Pudełko prezentowe zostaje rozpieczętowane",
-  "message.peach-crisp.gift_box_sealed": "Użyj nożyc, aby otworzyć pudełko prezentowe"
+  "message.peach-crisp.gift_box_sealed": "Użyj nożyc, aby otworzyć pudełko prezentowe",
+  "jade.peach-crisp.gift_box_sealed": "Zapieczętowane",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Stan zapieczętowania pudełka prezentowego"
 }

@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "禮盒：關閉",
   "subtitles.peach-crisp.gift_box_seal": "禮盒：封緘",
   "subtitles.peach-crisp.gift_box_unseal": "禮盒：拆封",
-  "message.peach-crisp.gift_box_sealed": "用剪刀拆開禮盒"
+  "message.peach-crisp.gift_box_sealed": "用剪刀拆開禮盒",
+  "jade.peach-crisp.gift_box_sealed": "已封緘",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "禮盒封緘狀態"
 }

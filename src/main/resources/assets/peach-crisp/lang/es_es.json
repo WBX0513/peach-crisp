@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Se cierra la caja de regalo",
   "subtitles.peach-crisp.gift_box_seal": "Se sella la caja de regalo",
   "subtitles.peach-crisp.gift_box_unseal": "Se desella la caja de regalo",
-  "message.peach-crisp.gift_box_sealed": "Usa unas tijeras para abrir la caja de regalo"
+  "message.peach-crisp.gift_box_sealed": "Usa unas tijeras para abrir la caja de regalo",
+  "jade.peach-crisp.gift_box_sealed": "Sellada",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Estado de sellado de la caja de regalo"
 }

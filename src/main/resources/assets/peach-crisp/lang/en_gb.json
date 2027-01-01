@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Gift box closes",
   "subtitles.peach-crisp.gift_box_seal": "Gift box sealed",
   "subtitles.peach-crisp.gift_box_unseal": "Gift box unsealed",
-  "message.peach-crisp.gift_box_sealed": "Use shears to cut open the gift box"
+  "message.peach-crisp.gift_box_sealed": "Use shears to cut open the gift box",
+  "jade.peach-crisp.gift_box_sealed": "Sealed",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Gift box seal status"
 }

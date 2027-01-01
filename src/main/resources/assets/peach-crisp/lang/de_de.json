@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Geschenkbox schließt sich",
   "subtitles.peach-crisp.gift_box_seal": "Geschenkbox versiegelt",
   "subtitles.peach-crisp.gift_box_unseal": "Geschenkbox entsiegelt",
-  "message.peach-crisp.gift_box_sealed": "Benutze eine Schere, um die Geschenkbox zu öffnen"
+  "message.peach-crisp.gift_box_sealed": "Benutze eine Schere, um die Geschenkbox zu öffnen",
+  "jade.peach-crisp.gift_box_sealed": "Versiegelt",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Versiegelungsstatus der Geschenkbox"
 }

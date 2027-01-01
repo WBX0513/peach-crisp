@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "선물 상자 닫힘",
   "subtitles.peach-crisp.gift_box_seal": "선물 상자 봉인",
   "subtitles.peach-crisp.gift_box_unseal": "선물 상자 개봉",
-  "message.peach-crisp.gift_box_sealed": "가위로 선물 상자를 열어야 합니다"
+  "message.peach-crisp.gift_box_sealed": "가위로 선물 상자를 열어야 합니다",
+  "jade.peach-crisp.gift_box_sealed": "봉인됨",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "선물 상자 봉인 상태"
 }

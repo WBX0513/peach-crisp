@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Dárková krabička se zavírá",
   "subtitles.peach-crisp.gift_box_seal": "Dárková krabička se zapečetí",
   "subtitles.peach-crisp.gift_box_unseal": "Dárková krabička se rozpečetí",
-  "message.peach-crisp.gift_box_sealed": "Použij nůžky k otevření dárkové krabičky"
+  "message.peach-crisp.gift_box_sealed": "Použij nůžky k otevření dárkové krabičky",
+  "jade.peach-crisp.gift_box_sealed": "Zapečetěno",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Stav zapečetění dárkové krabičky"
 }

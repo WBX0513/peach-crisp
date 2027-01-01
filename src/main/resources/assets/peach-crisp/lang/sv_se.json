@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Presentasken stängs",
   "subtitles.peach-crisp.gift_box_seal": "Presentasken förseglas",
   "subtitles.peach-crisp.gift_box_unseal": "Presentasken bryts upp",
-  "message.peach-crisp.gift_box_sealed": "Använd en sax för att öppna presentasken"
+  "message.peach-crisp.gift_box_sealed": "Använd en sax för att öppna presentasken",
+  "jade.peach-crisp.gift_box_sealed": "Förseglad",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Förseglingsstatus för presentasken"
 }

@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "A caixa de presente fecha",
   "subtitles.peach-crisp.gift_box_seal": "A caixa de presente é selada",
   "subtitles.peach-crisp.gift_box_unseal": "A caixa de presente é desselada",
-  "message.peach-crisp.gift_box_sealed": "Use uma tesoura para abrir a caixa de presente"
+  "message.peach-crisp.gift_box_sealed": "Use uma tesoura para abrir a caixa de presente",
+  "jade.peach-crisp.gift_box_sealed": "Selada",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Estado de selagem da caixa de presente"
 }

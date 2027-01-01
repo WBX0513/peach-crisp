@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Hộp quà đóng lại",
   "subtitles.peach-crisp.gift_box_seal": "Hộp quà được niêm phong",
   "subtitles.peach-crisp.gift_box_unseal": "Hộp quà được bóc niêm phong",
-  "message.peach-crisp.gift_box_sealed": "Dùng kéo để mở hộp quà"
+  "message.peach-crisp.gift_box_sealed": "Dùng kéo để mở hộp quà",
+  "jade.peach-crisp.gift_box_sealed": "Đã niêm phong",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Trạng thái niêm phong hộp quà"
 }

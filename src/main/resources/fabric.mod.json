@@ -25,6 +25,9 @@
       "net.ygreenmc.mods.peachcrisp.block.PeachCrispBlocks",
       "net.ygreenmc.mods.peachcrisp.item.PeachCrispItems",
       "net.ygreenmc.mods.peachcrisp.sound.PeachCrispSounds"
+    ],
+    "jade": [
+      "net.ygreenmc.mods.peachcrisp.compat.jade.PeachCrispJadePlugin"
     ]
   },
   "mixins": [
@@ -38,5 +41,8 @@
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
     "minecraft": "${minecraft_version}"
+  },
+  "suggests": {
+    "jade": "*"
   }
 }

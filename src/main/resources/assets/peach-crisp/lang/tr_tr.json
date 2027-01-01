@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Hediye kutusu kapanıyor",
   "subtitles.peach-crisp.gift_box_seal": "Hediye kutusu mühürleniyor",
   "subtitles.peach-crisp.gift_box_unseal": "Hediye kutusunun mührü kırılıyor",
-  "message.peach-crisp.gift_box_sealed": "Hediye kutusunu açmak için makas kullanın"
+  "message.peach-crisp.gift_box_sealed": "Hediye kutusunu açmak için makas kullanın",
+  "jade.peach-crisp.gift_box_sealed": "Mühürlü",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Hediye kutusu mühür durumu"
 }

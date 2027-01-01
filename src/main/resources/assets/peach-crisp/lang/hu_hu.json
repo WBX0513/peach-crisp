@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Az ajándékdoboz bezárul",
   "subtitles.peach-crisp.gift_box_seal": "Ajándékdoboz lepecsételve",
   "subtitles.peach-crisp.gift_box_unseal": "Ajándékdoboz felbontva",
-  "message.peach-crisp.gift_box_sealed": "Ollóval nyisd ki az ajándékdobozt"
+  "message.peach-crisp.gift_box_sealed": "Ollóval nyisd ki az ajándékdobozt",
+  "jade.peach-crisp.gift_box_sealed": "Lecsomózva",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Ajándékdoboz lepecsételési állapota"
 }

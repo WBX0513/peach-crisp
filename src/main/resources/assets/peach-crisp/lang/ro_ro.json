@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Cutia cadou se închide",
   "subtitles.peach-crisp.gift_box_seal": "Cutia cadou este sigilată",
   "subtitles.peach-crisp.gift_box_unseal": "Sigiliul cutiei cadou este rupt",
-  "message.peach-crisp.gift_box_sealed": "Folosește un foarfece pentru a deschide cutia cadou"
+  "message.peach-crisp.gift_box_sealed": "Folosește un foarfece pentru a deschide cutia cadou",
+  "jade.peach-crisp.gift_box_sealed": "Sigilată",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Starea sigiliului cutiei cadou"
 }

@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Подарункова коробка закривається",
   "subtitles.peach-crisp.gift_box_seal": "Подарункова коробка запечатується",
   "subtitles.peach-crisp.gift_box_unseal": "Подарункова коробка розпечатується",
-  "message.peach-crisp.gift_box_sealed": "Використайте ножиці, щоб відкрити подарункову коробку"
+  "message.peach-crisp.gift_box_sealed": "Використайте ножиці, щоб відкрити подарункову коробку",
+  "jade.peach-crisp.gift_box_sealed": "Запечатана",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Стан запечатування подарункової коробки"
 }

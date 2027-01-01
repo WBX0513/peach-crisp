@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Kotak hadiah tertutup",
   "subtitles.peach-crisp.gift_box_seal": "Kotak hadiah disegel",
   "subtitles.peach-crisp.gift_box_unseal": "Segel kotak hadiah dibuka",
-  "message.peach-crisp.gift_box_sealed": "Gunakan gunting untuk membuka kotak hadiah"
+  "message.peach-crisp.gift_box_sealed": "Gunakan gunting untuk membuka kotak hadiah",
+  "jade.peach-crisp.gift_box_sealed": "Tersegel",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Status segel kotak hadiah"
 }

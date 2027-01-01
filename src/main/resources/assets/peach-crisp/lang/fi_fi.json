@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "Lahjalaatikko sulkeutuu",
   "subtitles.peach-crisp.gift_box_seal": "Lahjalaatikko sinetöidään",
   "subtitles.peach-crisp.gift_box_unseal": "Lahjalaatikon sinetti avataan",
-  "message.peach-crisp.gift_box_sealed": "Käytä saksia lahjalaatikon avaamiseen"
+  "message.peach-crisp.gift_box_sealed": "Käytä saksia lahjalaatikon avaamiseen",
+  "jade.peach-crisp.gift_box_sealed": "Sinetöity",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "Lahjalaatikon sinetöintitila"
 }

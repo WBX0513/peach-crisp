@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "ギフトボックスが閉じる",
   "subtitles.peach-crisp.gift_box_seal": "ギフトボックスに封をする",
   "subtitles.peach-crisp.gift_box_unseal": "ギフトボックスの封を切る",
-  "message.peach-crisp.gift_box_sealed": "ハサミでギフトボックスを開けてください"
+  "message.peach-crisp.gift_box_sealed": "ハサミでギフトボックスを開けてください",
+  "jade.peach-crisp.gift_box_sealed": "封済み",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "ギフトボックスの封緘状態"
 }

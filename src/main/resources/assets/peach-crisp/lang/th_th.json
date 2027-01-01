@@ -11,5 +11,7 @@
   "subtitles.peach-crisp.gift_box_close": "กล่องของขวัญปิด",
   "subtitles.peach-crisp.gift_box_seal": "กล่องของขวัญถูกผนึก",
   "subtitles.peach-crisp.gift_box_unseal": "กล่องของขวัญถูกแกะผนึก",
-  "message.peach-crisp.gift_box_sealed": "ใช้กรรไกรตัดเปิดกล่องของขวัญ"
+  "message.peach-crisp.gift_box_sealed": "ใช้กรรไกรตัดเปิดกล่องของขวัญ",
+  "jade.peach-crisp.gift_box_sealed": "ผนึกแล้ว",
+  "config.jade.plugin_peach-crisp.gift_box_sealed": "สถานะการผนึกกล่องของขวัญ"
 }
