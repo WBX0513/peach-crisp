@@ -101,6 +101,7 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
                 public void buildRecipes() {
                     shapedPeachCrisp(this.output);
                     shapedGoldenPeachCrisp(this.output);
+                    shapedGiftBox(this.output);
                 }
             };
         }
@@ -156,6 +157,32 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
                 .requirements(AdvancementRequirements.Strategy.AND)
                 .rewards(AdvancementRewards.Builder.recipe(key).build())
                 .build(modId("recipe/golden_peach_crisp"));
+
+            output.accept(key, recipe, advancement);
+        }
+
+        private static void shapedGiftBox(RecipeOutput output) {
+            ResourceKey<Recipe<?>> key = recipeKey("gift_box");
+
+            Map<Character, Ingredient> keyed = new LinkedHashMap<>();
+            keyed.put('P', Ingredient.of(Items.PAPER));
+            keyed.put('R', Ingredient.of(Items.DYE.red()));
+            keyed.put('S', Ingredient.of(Items.STRING));
+
+            ShapedRecipe recipe = new ShapedRecipe(
+                RecipeBuilder.createCraftingCommonInfo(true),
+                RecipeBuilder.createCraftingBookInfo(RecipeCategory.DECORATIONS, null),
+                ShapedRecipePattern.of(keyed, List.of("PPP", "PRP", "PSP")),
+                new ItemStackTemplate(ModItems.GIFT_BOX, 1)
+            );
+
+            AdvancementHolder advancement = output.advancement()
+                .addCriterion("has_paper", InventoryChangeTrigger.TriggerInstance.hasItems(Items.PAPER))
+                .addCriterion("has_red_dye", InventoryChangeTrigger.TriggerInstance.hasItems(Items.DYE.red()))
+                .addCriterion("has_string", InventoryChangeTrigger.TriggerInstance.hasItems(Items.STRING))
+                .requirements(AdvancementRequirements.Strategy.AND)
+                .rewards(AdvancementRewards.Builder.recipe(key).build())
+                .build(modId("recipe/gift_box"));
 
             output.accept(key, recipe, advancement);
         }

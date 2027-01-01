@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "minecraft:paper",
+    "R": "minecraft:red_dye",
+    "S": "minecraft:string"
+  },
+  "pattern": [
+    "PPP",
+    "PRP",
+    "PSP"
+  ],
+  "result": {
+    "id": "peach-crisp:gift_box"
+  }
+}

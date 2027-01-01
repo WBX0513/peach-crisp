@@ -15,6 +15,7 @@ Peach Crisp is a Fabric mod for Minecraft that adds two new foods — **Peach Cr
 
 **Peach Crisp Gift Box**
 - Includes the Peach Crisp Gift Box, Opened Peach Crisp Gift Box and Gift Box Lid.
+- Crafted from 7 Paper, 1 Red Dye and 1 String.
 - Place the gift box in the world; right-click to put the lid on or take it off, with custom sounds and subtitles.
 
 **World integration**
@@ -57,6 +58,7 @@ Peach Crisp is a Fabric mod for Minecraft that adds two new foods — **Peach Cr
 
 **桃酥礼盒**
 - 包括桃酥礼盒、打开的桃酥礼盒和礼盒盖。
+- 由 7 张纸、1 个红色染料和 1 根线合成。
 - 可将礼盒放置在世界中，右键盖上或取下盒盖，并带有专属音效和字幕。
 
 **世界内容**
