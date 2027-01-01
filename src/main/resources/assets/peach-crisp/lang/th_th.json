@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "ได้รับขนมกรอบวอลนัท",
   "block.peach-crisp.gift_box": "กล่องของขวัญขนมกรอบวอลนัท",
   "block.peach-crisp.gift_box_open": "กล่องของขวัญขนมกรอบวอลนัทที่เปิดแล้ว",
+  "block.peach-crisp.gift_box_sealed": "กล่องของขวัญขนมกรอบวอลนัทที่ผนึกแล้ว",
   "item.peach-crisp.gift_box_lid": "ฝากล่องของขวัญ",
   "itemGroup.peach-crisp.peach_crisp": "ขนมกรอบวอลนัท",
   "subtitles.peach-crisp.gift_box_open": "กล่องของขวัญเปิด",
-  "subtitles.peach-crisp.gift_box_close": "กล่องของขวัญปิด"
+  "subtitles.peach-crisp.gift_box_close": "กล่องของขวัญปิด",
+  "subtitles.peach-crisp.gift_box_seal": "กล่องของขวัญถูกผนึก",
+  "subtitles.peach-crisp.gift_box_unseal": "กล่องของขวัญถูกแกะผนึก",
+  "message.peach-crisp.gift_box_sealed": "ใช้กรรไกรตัดเปิดกล่องของขวัญ"
 }

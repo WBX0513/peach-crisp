@@ -3,13 +3,16 @@ package net.ygreenmc.mods.peachcrisp.event;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.Prediction;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
@@ -48,6 +51,37 @@ public final class GiftBoxInteractions {
             return InteractionResult.SUCCESS;
         }
 
+        if (state.is(ModBlocks.GIFT_BOX) && held.is(Items.STRING) && !player.isSecondaryUseActive()) {
+            if (!level.isClientSide()) {
+                level.setBlockAndUpdate(pos, ModBlocks.GIFT_BOX_SEALED.defaultBlockState());
+                if (!player.isCreative()) {
+                    held.consume(1, player);
+                }
+                playSound(level, pos, ModSounds.GIFT_BOX_SEAL, 1.0f);
+            }
+            return InteractionResult.SUCCESS;
+        }
+
+        if (state.is(ModBlocks.GIFT_BOX_SEALED)) {
+            if (held.is(Items.SHEARS)) {
+                if (!level.isClientSide()) {
+                    level.setBlockAndUpdate(pos, ModBlocks.GIFT_BOX.defaultBlockState());
+                    if (!player.isCreative()) {
+                        held.hurtAndBreak(1, player, EquipmentSlot.MAINHAND);
+                    }
+                    playSound(level, pos, ModSounds.GIFT_BOX_UNSEAL, 1.0f);
+                }
+                return InteractionResult.SUCCESS;
+            }
+            if (!player.isSecondaryUseActive()) {
+                if (!level.isClientSide()) {
+                    player.sendOverlayMessage(Component.translatable("message.peach-crisp.gift_box_sealed"));
+                }
+                return InteractionResult.SUCCESS;
+            }
+            return InteractionResult.PASS;
+        }
+
         if (state.is(ModBlocks.GIFT_BOX) && !player.isSecondaryUseActive()) {
             if (!level.isClientSide()) {
                 level.setBlockAndUpdate(pos, ModBlocks.GIFT_BOX_OPEN.defaultBlockState());
@@ -65,6 +99,6 @@ public final class GiftBoxInteractions {
     }
 
     public static boolean isGiftBox(Block block) {
-        return block == ModBlocks.GIFT_BOX || block == ModBlocks.GIFT_BOX_OPEN;
+        return block == ModBlocks.GIFT_BOX || block == ModBlocks.GIFT_BOX_OPEN || block == ModBlocks.GIFT_BOX_SEALED;
     }
 }

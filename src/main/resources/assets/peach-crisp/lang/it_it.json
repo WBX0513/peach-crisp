@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Ottenere un pezzo di biscotto alle noci",
   "block.peach-crisp.gift_box": "Scatola regalo di biscotto alle noci",
   "block.peach-crisp.gift_box_open": "Scatola regalo di biscotto alle noci aperta",
+  "block.peach-crisp.gift_box_sealed": "Scatola regalo di biscotto alle noci sigillata",
   "item.peach-crisp.gift_box_lid": "Coperchio della scatola regalo",
   "itemGroup.peach-crisp.peach_crisp": "Biscotto alle noci",
   "subtitles.peach-crisp.gift_box_open": "La scatola regalo si apre",
-  "subtitles.peach-crisp.gift_box_close": "La scatola regalo si chiude"
+  "subtitles.peach-crisp.gift_box_close": "La scatola regalo si chiude",
+  "subtitles.peach-crisp.gift_box_seal": "La scatola regalo viene sigillata",
+  "subtitles.peach-crisp.gift_box_unseal": "La scatola regalo viene dissigillata",
+  "message.peach-crisp.gift_box_sealed": "Usa delle cesoie per aprire la scatola regalo"
 }

@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "获得一块桃酥",
   "block.peach-crisp.gift_box": "桃酥礼盒",
   "block.peach-crisp.gift_box_open": "打开的桃酥礼盒",
+  "block.peach-crisp.gift_box_sealed": "封缄的桃酥礼盒",
   "item.peach-crisp.gift_box_lid": "礼盒盖",
   "itemGroup.peach-crisp.peach_crisp": "桃酥",
   "subtitles.peach-crisp.gift_box_open": "礼盒：打开",
-  "subtitles.peach-crisp.gift_box_close": "礼盒：关闭"
+  "subtitles.peach-crisp.gift_box_close": "礼盒：关闭",
+  "subtitles.peach-crisp.gift_box_seal": "礼盒：封缄",
+  "subtitles.peach-crisp.gift_box_unseal": "礼盒：拆封",
+  "message.peach-crisp.gift_box_sealed": "用剪刀拆开礼盒"
 }

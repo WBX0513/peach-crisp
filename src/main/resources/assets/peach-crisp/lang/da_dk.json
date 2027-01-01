@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Få et stykke nøddekiks",
   "block.peach-crisp.gift_box": "Gaveæske med nøddekiks",
   "block.peach-crisp.gift_box_open": "Åben gaveæske med nøddekiks",
+  "block.peach-crisp.gift_box_sealed": "Forseglet gaveæske med nøddekiks",
   "item.peach-crisp.gift_box_lid": "Låg til gaveæske",
   "itemGroup.peach-crisp.peach_crisp": "Nøddekiks",
   "subtitles.peach-crisp.gift_box_open": "Gaveæsken åbnes",
-  "subtitles.peach-crisp.gift_box_close": "Gaveæsken lukkes"
+  "subtitles.peach-crisp.gift_box_close": "Gaveæsken lukkes",
+  "subtitles.peach-crisp.gift_box_seal": "Gaveæsken forsegles",
+  "subtitles.peach-crisp.gift_box_unseal": "Forseglingen på gaveæsken brydes",
+  "message.peach-crisp.gift_box_sealed": "Brug en saks til at åbne gaveæsken"
 }

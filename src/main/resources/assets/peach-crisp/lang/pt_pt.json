@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Obter um pedaço de biscoito de noz",
   "block.peach-crisp.gift_box": "Caixa de presente de biscoito de noz",
   "block.peach-crisp.gift_box_open": "Caixa de presente de biscoito de noz aberta",
+  "block.peach-crisp.gift_box_sealed": "Caixa de presente de biscoito de noz selada",
   "item.peach-crisp.gift_box_lid": "Tampa da caixa de presente",
   "itemGroup.peach-crisp.peach_crisp": "Biscoito de noz",
   "subtitles.peach-crisp.gift_box_open": "A caixa de presente abre",
-  "subtitles.peach-crisp.gift_box_close": "A caixa de presente fecha"
+  "subtitles.peach-crisp.gift_box_close": "A caixa de presente fecha",
+  "subtitles.peach-crisp.gift_box_seal": "A caixa de presente é selada",
+  "subtitles.peach-crisp.gift_box_unseal": "A caixa de presente é desselada",
+  "message.peach-crisp.gift_box_sealed": "Use uma tesoura para abrir a caixa de presente"
 }

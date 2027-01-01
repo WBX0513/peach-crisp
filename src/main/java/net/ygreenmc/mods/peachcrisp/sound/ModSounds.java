@@ -13,6 +13,10 @@ public final class ModSounds {
 
     public static final SoundEvent GIFT_BOX_OPEN = register("block.gift_box.open");
 
+    public static final SoundEvent GIFT_BOX_SEAL = register("block.gift_box.seal");
+
+    public static final SoundEvent GIFT_BOX_UNSEAL = register("block.gift_box.unseal");
+
     private ModSounds() {
     }
 

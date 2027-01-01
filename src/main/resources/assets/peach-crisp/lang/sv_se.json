@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Få en bit nötkex",
   "block.peach-crisp.gift_box": "Presentask med nötkex",
   "block.peach-crisp.gift_box_open": "Öppen presentask med nötkex",
+  "block.peach-crisp.gift_box_sealed": "Förseglad presentask med nötkex",
   "item.peach-crisp.gift_box_lid": "Lock till presentask",
   "itemGroup.peach-crisp.peach_crisp": "Nötkex",
   "subtitles.peach-crisp.gift_box_open": "Presentasken öppnas",
-  "subtitles.peach-crisp.gift_box_close": "Presentasken stängs"
+  "subtitles.peach-crisp.gift_box_close": "Presentasken stängs",
+  "subtitles.peach-crisp.gift_box_seal": "Presentasken förseglas",
+  "subtitles.peach-crisp.gift_box_unseal": "Presentasken bryts upp",
+  "message.peach-crisp.gift_box_sealed": "Använd en sax för att öppna presentasken"
 }

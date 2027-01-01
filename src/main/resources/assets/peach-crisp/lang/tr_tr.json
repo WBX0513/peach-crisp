@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Bir parça cevizli kurabiye elde etmek",
   "block.peach-crisp.gift_box": "Cevizli kurabiye hediye kutusu",
   "block.peach-crisp.gift_box_open": "Açık cevizli kurabiye hediye kutusu",
+  "block.peach-crisp.gift_box_sealed": "Mühürlü cevizli kurabiye hediye kutusu",
   "item.peach-crisp.gift_box_lid": "Hediye kutusu kapağı",
   "itemGroup.peach-crisp.peach_crisp": "Cevizli kurabiye",
   "subtitles.peach-crisp.gift_box_open": "Hediye kutusu açılıyor",
-  "subtitles.peach-crisp.gift_box_close": "Hediye kutusu kapanıyor"
+  "subtitles.peach-crisp.gift_box_close": "Hediye kutusu kapanıyor",
+  "subtitles.peach-crisp.gift_box_seal": "Hediye kutusu mühürleniyor",
+  "subtitles.peach-crisp.gift_box_unseal": "Hediye kutusunun mührü kırılıyor",
+  "message.peach-crisp.gift_box_sealed": "Hediye kutusunu açmak için makas kullanın"
 }

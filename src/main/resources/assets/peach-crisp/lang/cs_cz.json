@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Získat kousek ořechové sušenky",
   "block.peach-crisp.gift_box": "Dárková krabička s ořechovou sušenkou",
   "block.peach-crisp.gift_box_open": "Otevřená dárková krabička s ořechovou sušenkou",
+  "block.peach-crisp.gift_box_sealed": "Zapečetěná dárková krabička s ořechovou sušenkou",
   "item.peach-crisp.gift_box_lid": "Víčko dárkové krabičky",
   "itemGroup.peach-crisp.peach_crisp": "Ořechová sušenka",
   "subtitles.peach-crisp.gift_box_open": "Dárková krabička se otevírá",
-  "subtitles.peach-crisp.gift_box_close": "Dárková krabička se zavírá"
+  "subtitles.peach-crisp.gift_box_close": "Dárková krabička se zavírá",
+  "subtitles.peach-crisp.gift_box_seal": "Dárková krabička se zapečetí",
+  "subtitles.peach-crisp.gift_box_unseal": "Dárková krabička se rozpečetí",
+  "message.peach-crisp.gift_box_sealed": "Použij nůžky k otevření dárkové krabičky"
 }

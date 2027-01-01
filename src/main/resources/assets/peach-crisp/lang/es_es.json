@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Conseguir un trozo de galleta quebradiza de nuez",
   "block.peach-crisp.gift_box": "Caja de regalo de galleta quebradiza de nuez",
   "block.peach-crisp.gift_box_open": "Caja de regalo de galleta quebradiza de nuez abierta",
+  "block.peach-crisp.gift_box_sealed": "Caja de regalo de galleta quebradiza de nuez sellada",
   "item.peach-crisp.gift_box_lid": "Tapa de caja de regalo",
   "itemGroup.peach-crisp.peach_crisp": "Galleta quebradiza de nuez",
   "subtitles.peach-crisp.gift_box_open": "Se abre la caja de regalo",
-  "subtitles.peach-crisp.gift_box_close": "Se cierra la caja de regalo"
+  "subtitles.peach-crisp.gift_box_close": "Se cierra la caja de regalo",
+  "subtitles.peach-crisp.gift_box_seal": "Se sella la caja de regalo",
+  "subtitles.peach-crisp.gift_box_unseal": "Se desella la caja de regalo",
+  "message.peach-crisp.gift_box_sealed": "Usa unas tijeras para abrir la caja de regalo"
 }

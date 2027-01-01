@@ -15,6 +15,8 @@ public final class ModBlocks {
 
     public static final Block GIFT_BOX_OPEN = register("gift_box_open");
 
+    public static final Block GIFT_BOX_SEALED = register("gift_box_sealed");
+
     private ModBlocks() {
     }
 

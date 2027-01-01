@@ -11,5 +11,19 @@
     "sounds": [
       "minecraft:block/barrel/close"
     ]
+  },
+  "block.gift_box.seal": {
+    "subtitle": "subtitles.peach-crisp.gift_box_seal",
+    "sounds": [
+      "minecraft:entity/leashknot/place1",
+      "minecraft:entity/leashknot/place2",
+      "minecraft:entity/leashknot/place3"
+    ]
+  },
+  "block.gift_box.unseal": {
+    "subtitle": "subtitles.peach-crisp.gift_box_unseal",
+    "sounds": [
+      "minecraft:mob/sheep/shear"
+    ]
   }
 }

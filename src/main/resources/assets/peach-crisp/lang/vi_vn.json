@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Nhận một chiếc bánh giòn óc chó",
   "block.peach-crisp.gift_box": "Hộp quà bánh giòn óc chó",
   "block.peach-crisp.gift_box_open": "Hộp quà bánh giòn óc chó đã mở",
+  "block.peach-crisp.gift_box_sealed": "Hộp quà bánh giòn óc chó đã niêm phong",
   "item.peach-crisp.gift_box_lid": "Nắp hộp quà",
   "itemGroup.peach-crisp.peach_crisp": "Bánh giòn óc chó",
   "subtitles.peach-crisp.gift_box_open": "Hộp quà mở ra",
-  "subtitles.peach-crisp.gift_box_close": "Hộp quà đóng lại"
+  "subtitles.peach-crisp.gift_box_close": "Hộp quà đóng lại",
+  "subtitles.peach-crisp.gift_box_seal": "Hộp quà được niêm phong",
+  "subtitles.peach-crisp.gift_box_unseal": "Hộp quà được bóc niêm phong",
+  "message.peach-crisp.gift_box_sealed": "Dùng kéo để mở hộp quà"
 }

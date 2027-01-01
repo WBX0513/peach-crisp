@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Få et stykke nøttekjeks",
   "block.peach-crisp.gift_box": "Gaveeske med nøttekjeks",
   "block.peach-crisp.gift_box_open": "Åpen gaveeske med nøttekjeks",
+  "block.peach-crisp.gift_box_sealed": "Forseglet gaveeske med nøttekjeks",
   "item.peach-crisp.gift_box_lid": "Lokk til gaveeske",
   "itemGroup.peach-crisp.peach_crisp": "Nøttekjeks",
   "subtitles.peach-crisp.gift_box_open": "Gaveesken åpnes",
-  "subtitles.peach-crisp.gift_box_close": "Gaveesken lukkes"
+  "subtitles.peach-crisp.gift_box_close": "Gaveesken lukkes",
+  "subtitles.peach-crisp.gift_box_seal": "Gaveesken forsegles",
+  "subtitles.peach-crisp.gift_box_unseal": "Forseglingen på gaveesken brytes",
+  "message.peach-crisp.gift_box_sealed": "Bruk en saks for å åpne gaveesken"
 }

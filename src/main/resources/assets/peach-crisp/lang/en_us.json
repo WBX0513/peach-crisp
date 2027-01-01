@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Obtain a Peach Crisp",
   "block.peach-crisp.gift_box": "Peach Crisp Gift Box",
   "block.peach-crisp.gift_box_open": "Opened Peach Crisp Gift Box",
+  "block.peach-crisp.gift_box_sealed": "Sealed Peach Crisp Gift Box",
   "item.peach-crisp.gift_box_lid": "Gift Box Lid",
   "itemGroup.peach-crisp.peach_crisp": "Peach Crisp",
   "subtitles.peach-crisp.gift_box_open": "Gift box opens",
-  "subtitles.peach-crisp.gift_box_close": "Gift box closes"
+  "subtitles.peach-crisp.gift_box_close": "Gift box closes",
+  "subtitles.peach-crisp.gift_box_seal": "Gift box sealed",
+  "subtitles.peach-crisp.gift_box_unseal": "Gift box unsealed",
+  "message.peach-crisp.gift_box_sealed": "Use shears to cut open the gift box"
 }

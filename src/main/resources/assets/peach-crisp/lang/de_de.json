@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Ein Stück Walnussgebäck bekommen",
   "block.peach-crisp.gift_box": "Walnussgebäck-Geschenkbox",
   "block.peach-crisp.gift_box_open": "Geöffnete Walnussgebäck-Geschenkbox",
+  "block.peach-crisp.gift_box_sealed": "Versiegelte Walnussgebäck-Geschenkbox",
   "item.peach-crisp.gift_box_lid": "Geschenkboxdeckel",
   "itemGroup.peach-crisp.peach_crisp": "Walnussgebäck",
   "subtitles.peach-crisp.gift_box_open": "Geschenkbox öffnet sich",
-  "subtitles.peach-crisp.gift_box_close": "Geschenkbox schließt sich"
+  "subtitles.peach-crisp.gift_box_close": "Geschenkbox schließt sich",
+  "subtitles.peach-crisp.gift_box_seal": "Geschenkbox versiegelt",
+  "subtitles.peach-crisp.gift_box_unseal": "Geschenkbox entsiegelt",
+  "message.peach-crisp.gift_box_sealed": "Benutze eine Schere, um die Geschenkbox zu öffnen"
 }

@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Dapatkan sekeping kuih rangup walnut",
   "block.peach-crisp.gift_box": "Kotak hadiah kuih rangup walnut",
   "block.peach-crisp.gift_box_open": "Kotak hadiah kuih rangup walnut terbuka",
+  "block.peach-crisp.gift_box_sealed": "Kotak hadiah kuih rangup walnut dimeterai",
   "item.peach-crisp.gift_box_lid": "Penutup kotak hadiah",
   "itemGroup.peach-crisp.peach_crisp": "Kuih rangup walnut",
   "subtitles.peach-crisp.gift_box_open": "Kotak hadiah dibuka",
-  "subtitles.peach-crisp.gift_box_close": "Kotak hadiah ditutup"
+  "subtitles.peach-crisp.gift_box_close": "Kotak hadiah ditutup",
+  "subtitles.peach-crisp.gift_box_seal": "Kotak hadiah dimeteraikan",
+  "subtitles.peach-crisp.gift_box_unseal": "Meterai kotak hadiah dibuka",
+  "message.peach-crisp.gift_box_sealed": "Gunakan gunting untuk membuka kotak hadiah"
 }

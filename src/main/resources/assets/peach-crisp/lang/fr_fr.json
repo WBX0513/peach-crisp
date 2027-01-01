@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Obtenir un morceau de sablé aux noix",
   "block.peach-crisp.gift_box": "Boîte cadeau de sablé aux noix",
   "block.peach-crisp.gift_box_open": "Boîte cadeau de sablé aux noix ouverte",
+  "block.peach-crisp.gift_box_sealed": "Boîte cadeau de sablé aux noix scellée",
   "item.peach-crisp.gift_box_lid": "Couvercle de boîte cadeau",
   "itemGroup.peach-crisp.peach_crisp": "Sablé aux noix",
   "subtitles.peach-crisp.gift_box_open": "La boîte cadeau s'ouvre",
-  "subtitles.peach-crisp.gift_box_close": "La boîte cadeau se ferme"
+  "subtitles.peach-crisp.gift_box_close": "La boîte cadeau se ferme",
+  "subtitles.peach-crisp.gift_box_seal": "La boîte cadeau est scellée",
+  "subtitles.peach-crisp.gift_box_unseal": "La boîte cadeau est descellée",
+  "message.peach-crisp.gift_box_sealed": "Utilisez des cisailles pour ouvrir la boîte cadeau"
 }

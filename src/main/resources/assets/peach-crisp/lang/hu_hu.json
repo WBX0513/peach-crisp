@@ -5,8 +5,12 @@
   "advancement.peach-crisp.peach_crisp.description": "Szerezz egy diós ropogóst",
   "block.peach-crisp.gift_box": "Diós ropogós ajándékdoboz",
   "block.peach-crisp.gift_box_open": "Kinyitott diós ropogós ajándékdoboz",
+  "block.peach-crisp.gift_box_sealed": "Lecsomózott diós ropogós ajándékdoboz",
   "item.peach-crisp.gift_box_lid": "Ajándékdoboz fedele",
   "itemGroup.peach-crisp.peach_crisp": "Diós ropogós",
   "subtitles.peach-crisp.gift_box_open": "Az ajándékdoboz kinyílik",
-  "subtitles.peach-crisp.gift_box_close": "Az ajándékdoboz bezárul"
+  "subtitles.peach-crisp.gift_box_close": "Az ajándékdoboz bezárul",
+  "subtitles.peach-crisp.gift_box_seal": "Ajándékdoboz lepecsételve",
+  "subtitles.peach-crisp.gift_box_unseal": "Ajándékdoboz felbontva",
+  "message.peach-crisp.gift_box_sealed": "Ollóval nyisd ki az ajándékdobozt"
 }
