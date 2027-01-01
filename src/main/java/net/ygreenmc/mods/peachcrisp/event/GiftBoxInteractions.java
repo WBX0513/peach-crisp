@@ -41,18 +41,25 @@ public final class GiftBoxInteractions {
         BlockState state = level.getBlockState(pos);
         ItemStack held = player.getItemInHand(hand);
 
-        if (state.is(ModBlocks.GIFT_BOX_OPEN) && held.is(ModItems.GIFT_BOX_LID)) {
-            if (!level.isClientSide()) {
-                level.setBlockAndUpdate(pos, ModBlocks.GIFT_BOX.defaultBlockState());
-                if (!player.isCreative()) {
-                    held.consume(1, player);
-                }
-                playSound(level, pos, ModSounds.GIFT_BOX_CLOSE, 1.0f);
-            }
-            return InteractionResult.SUCCESS;
+        if (!state.is(ModBlocks.GIFT_BOX)) {
+            return InteractionResult.PASS;
         }
 
-        if (state.is(ModBlocks.GIFT_BOX) && !state.getValue(GiftBoxBlock.SEALED)) {
+        if (state.getValue(GiftBoxBlock.OPEN)) {
+            if (held.is(ModItems.GIFT_BOX_LID)) {
+                if (!level.isClientSide()) {
+                    level.setBlockAndUpdate(pos, state.setValue(GiftBoxBlock.OPEN, false));
+                    if (!player.isCreative()) {
+                        held.consume(1, player);
+                    }
+                    playSound(level, pos, ModSounds.GIFT_BOX_CLOSE, 1.0f);
+                }
+                return InteractionResult.SUCCESS;
+            }
+            return InteractionResult.PASS;
+        }
+
+        if (!state.getValue(GiftBoxBlock.SEALED)) {
             if (held.is(Items.STRING) && !player.isSecondaryUseActive()) {
                 if (!level.isClientSide()) {
                     level.setBlockAndUpdate(pos, state.setValue(GiftBoxBlock.SEALED, true));
@@ -65,7 +72,7 @@ public final class GiftBoxInteractions {
             }
             if (!player.isSecondaryUseActive()) {
                 if (!level.isClientSide()) {
-                    level.setBlockAndUpdate(pos, ModBlocks.GIFT_BOX_OPEN.defaultBlockState());
+                    level.setBlockAndUpdate(pos, state.setValue(GiftBoxBlock.OPEN, true));
                     player.getInventory().placeItemBackInInventory(new ItemStack(ModItems.GIFT_BOX_LID), Prediction.SERVER_ONLY);
                     playSound(level, pos, ModSounds.GIFT_BOX_OPEN, 1.2f);
                 }
@@ -74,27 +81,23 @@ public final class GiftBoxInteractions {
             return InteractionResult.PASS;
         }
 
-        if (state.is(ModBlocks.GIFT_BOX) && state.getValue(GiftBoxBlock.SEALED)) {
-            if (held.is(Items.SHEARS) && !player.isSecondaryUseActive()) {
-                if (!level.isClientSide()) {
-                    level.setBlockAndUpdate(pos, state.setValue(GiftBoxBlock.SEALED, false));
-                    if (!player.isCreative()) {
-                        held.hurtAndBreak(1, player, EquipmentSlot.MAINHAND);
-                        player.getInventory().placeItemBackInInventory(new ItemStack(Items.STRING), Prediction.SERVER_ONLY);
-                    }
-                    playSound(level, pos, ModSounds.GIFT_BOX_UNSEAL, 1.0f);
+        if (held.is(Items.SHEARS) && !player.isSecondaryUseActive()) {
+            if (!level.isClientSide()) {
+                level.setBlockAndUpdate(pos, state.setValue(GiftBoxBlock.SEALED, false));
+                if (!player.isCreative()) {
+                    held.hurtAndBreak(1, player, EquipmentSlot.MAINHAND);
+                    player.getInventory().placeItemBackInInventory(new ItemStack(Items.STRING), Prediction.SERVER_ONLY);
                 }
-                return InteractionResult.SUCCESS;
+                playSound(level, pos, ModSounds.GIFT_BOX_UNSEAL, 1.0f);
             }
-            if (!player.isSecondaryUseActive()) {
-                if (!level.isClientSide()) {
-                    player.sendOverlayMessage(Component.translatable("message.peach-crisp.gift_box_sealed"));
-                }
-                return InteractionResult.SUCCESS;
-            }
-            return InteractionResult.PASS;
+            return InteractionResult.SUCCESS;
         }
-
+        if (!player.isSecondaryUseActive()) {
+            if (!level.isClientSide()) {
+                player.sendOverlayMessage(Component.translatable("message.peach-crisp.gift_box_sealed"));
+            }
+            return InteractionResult.SUCCESS;
+        }
         return InteractionResult.PASS;
     }
 
@@ -103,6 +106,6 @@ public final class GiftBoxInteractions {
     }
 
     public static boolean isGiftBox(Block block) {
-        return block == ModBlocks.GIFT_BOX || block == ModBlocks.GIFT_BOX_OPEN;
+        return block == ModBlocks.GIFT_BOX;
     }
 }

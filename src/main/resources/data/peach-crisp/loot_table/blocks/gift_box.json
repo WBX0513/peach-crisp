@@ -12,6 +12,7 @@
             "type": "minecraft:copy_state",
             "block": "peach-crisp:gift_box",
             "properties": [
+              "open",
               "sealed"
             ]
           },

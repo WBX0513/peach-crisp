@@ -10,13 +10,10 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import net.ygreenmc.mods.peachcrisp.PeachCrisp;
 import net.ygreenmc.mods.peachcrisp.block.custom.GiftBoxBlock;
-import net.ygreenmc.mods.peachcrisp.block.custom.GiftBoxOpenBlock;
 
 public final class ModBlocks {
 
     public static final Block GIFT_BOX = register("gift_box", GiftBoxBlock::new);
-
-    public static final Block GIFT_BOX_OPEN = register("gift_box_open", GiftBoxOpenBlock::new);
 
     private ModBlocks() {
     }

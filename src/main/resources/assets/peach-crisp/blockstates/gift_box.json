@@ -1,9 +1,15 @@
 {
   "variants": {
-    "sealed=false": {
+    "open=true,sealed=false": {
+      "model": "peach-crisp:block/gift_box_open"
+    },
+    "open=true,sealed=true": {
+      "model": "peach-crisp:block/gift_box_open"
+    },
+    "open=false,sealed=false": {
       "model": "peach-crisp:block/gift_box"
     },
-    "sealed=true": {
+    "open=false,sealed=true": {
       "model": "peach-crisp:block/gift_box_sealed"
     }
   }

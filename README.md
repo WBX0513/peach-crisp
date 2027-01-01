@@ -19,9 +19,9 @@ Peach Crisp is a Fabric mod for Minecraft that adds two new foods — **Peach Cr
 - Crafted like a Golden Apple, with a Peach Crisp in the center (yields 1).
 
 **Peach Crisp Gift Box**
-- Includes the Peach Crisp Gift Box, Opened Peach Crisp Gift Box and Gift Box Lid.
+- Includes the Peach Crisp Gift Box and Gift Box Lid.
 - Crafted from 7 Paper, 1 Red Dye and 1 String.
-- Place the gift box in the world; right-click to put the lid on or take it off, with custom sounds and subtitles.
+- Place the gift box in the world; right-click to open it or put the lid back on, with custom sounds and subtitles.
 - Use String on a closed gift box to seal it, and Shears to unseal it (the string is returned).
 - Supports [Jade](https://modrinth.com/mod/jade): the tooltip shows when a gift box is sealed.
 
@@ -84,9 +84,9 @@ MIT License — see [LICENSE](LICENSE).
 - 合成方式类似金苹果，中间放桃酥，产出 1 个。
 
 **桃酥礼盒**
-- 包括桃酥礼盒、打开的桃酥礼盒和礼盒盖。
+- 包括桃酥礼盒和礼盒盖。
 - 由 7 张纸、1 个红色染料和 1 根线合成。
-- 可将礼盒放置在世界中，右键盖上或取下盒盖，并带有专属音效和字幕。
+- 可将礼盒放置在世界中，右键打开或重新盖上盒盖，并带有专属音效和字幕。
 - 手持线右键可封缄礼盒，手持剪刀右键可拆封并返还线。
 - 支持 [Jade](https://modrinth.com/mod/jade)：提示框会显示礼盒是否已封缄。
 
