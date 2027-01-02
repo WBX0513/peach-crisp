@@ -7,16 +7,66 @@
       },
       "entries": [
         {
-          "type": "minecraft:item",
-          "modifier": {
-            "type": "minecraft:copy_state",
-            "block": "peach-crisp:gift_box",
-            "properties": [
-              "open",
-              "sealed"
-            ]
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "peach-crisp:gift_box",
+                "state": {
+                  "sealed": "true"
+                }
+              },
+              "modifier": {
+                "type": "minecraft:copy_state",
+                "block": "peach-crisp:gift_box",
+                "properties": [
+                  "open",
+                  "sealed"
+                ]
+              },
+              "name": "peach-crisp:gift_box"
+            },
+            {
+              "type": "minecraft:item",
+              "modifier": {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:block_state": {
+                    "open": "true",
+                    "sealed": "false"
+                  }
+                }
+              },
+              "name": "peach-crisp:gift_box"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
           },
-          "name": "peach-crisp:gift_box"
+          {
+            "type": "minecraft:match_block",
+            "blocks": "peach-crisp:gift_box",
+            "state": {
+              "open": "false",
+              "sealed": "false"
+            }
+          }
+        ]
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "peach-crisp:gift_box_lid"
         }
       ],
       "rolls": 1
