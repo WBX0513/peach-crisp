@@ -53,7 +53,6 @@ import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.item.crafting.ShapedRecipe;
 import net.minecraft.world.item.crafting.ShapedRecipePattern;
-import net.minecraft.world.item.crafting.ShapelessRecipe;
 import net.minecraft.world.item.trading.TradeCost;
 import net.minecraft.world.item.trading.TradeSet;
 import net.minecraft.world.item.trading.VillagerTrade;
@@ -108,7 +107,7 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
                     shapedPeachCrisp(this.output);
                     shapedGoldenPeachCrisp(this.output);
                     shapedGiftBox(this.output, registries);
-                    shapelessGiftBoxLid(this.output);
+                    shapedGiftBoxLid(this.output);
                 }
             };
         }
@@ -204,20 +203,18 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
             output.accept(key, recipe, advancement);
         }
 
-        private static void shapelessGiftBoxLid(RecipeOutput output) {
+        private static void shapedGiftBoxLid(RecipeOutput output) {
             ResourceKey<Recipe<?>> key = recipeKey("gift_box_lid");
 
-            ShapelessRecipe recipe = new ShapelessRecipe(
+            Map<Character, Ingredient> keyed = new LinkedHashMap<>();
+            keyed.put('P', Ingredient.of(Items.PAPER));
+            keyed.put('R', Ingredient.of(Items.DYE.red()));
+
+            ShapedRecipe recipe = new ShapedRecipe(
                 RecipeBuilder.createCraftingCommonInfo(true),
                 RecipeBuilder.createCraftingBookInfo(RecipeCategory.MISC, null),
-                new ItemStackTemplate(ModItems.GIFT_BOX_LID, 1),
-                List.of(
-                    Ingredient.of(Items.PAPER),
-                    Ingredient.of(Items.PAPER),
-                    Ingredient.of(Items.PAPER),
-                    Ingredient.of(Items.PAPER),
-                    Ingredient.of(Items.DYE.red())
-                )
+                ShapedRecipePattern.of(keyed, List.of("PPP", "PRP")),
+                new ItemStackTemplate(ModItems.GIFT_BOX_LID, 1)
             );
 
             AdvancementHolder advancement = output.advancement()

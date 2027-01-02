@@ -1,11 +1,12 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    "minecraft:paper",
-    "minecraft:paper",
-    "minecraft:paper",
-    "minecraft:paper",
-    "minecraft:red_dye"
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "minecraft:paper",
+    "R": "minecraft:red_dye"
+  },
+  "pattern": [
+    "PPP",
+    "PRP"
   ],
   "result": {
     "id": "peach-crisp:gift_box_lid"
