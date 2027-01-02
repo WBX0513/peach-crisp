@@ -28,8 +28,11 @@ import net.minecraft.advancements.AdvancementRequirements;
 import net.minecraft.advancements.AdvancementRewards;
 import net.minecraft.advancements.AdvancementType;
 import net.minecraft.advancements.triggers.InventoryChangeTrigger;
+import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.HolderSet;
+import net.minecraft.core.component.DataComponentPatch;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.data.recipes.RecipeBuilder;
@@ -45,10 +48,12 @@ import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.component.BlockItemStateProperties;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.item.crafting.ShapedRecipe;
 import net.minecraft.world.item.crafting.ShapedRecipePattern;
+import net.minecraft.world.item.crafting.ShapelessRecipe;
 import net.minecraft.world.item.trading.TradeCost;
 import net.minecraft.world.item.trading.TradeSet;
 import net.minecraft.world.item.trading.VillagerTrade;
@@ -57,6 +62,7 @@ import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntPr
 import org.jspecify.annotations.NullMarked;
 
 import ygstudios.peachcrisp.PeachCrisp;
+import ygstudios.peachcrisp.block.custom.GiftBoxBlock;
 import ygstudios.peachcrisp.item.ModItems;
 
 @NullMarked
@@ -101,7 +107,8 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
                 public void buildRecipes() {
                     shapedPeachCrisp(this.output);
                     shapedGoldenPeachCrisp(this.output);
-                    shapedGiftBox(this.output);
+                    shapedGiftBox(this.output, registries);
+                    shapelessGiftBoxLid(this.output);
                 }
             };
         }
@@ -161,7 +168,7 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
             output.accept(key, recipe, advancement);
         }
 
-        private static void shapedGiftBox(RecipeOutput output) {
+        private static void shapedGiftBox(RecipeOutput output, HolderLookup.Provider registries) {
             ResourceKey<Recipe<?>> key = recipeKey("gift_box");
 
             Map<Character, Ingredient> keyed = new LinkedHashMap<>();
@@ -169,11 +176,21 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
             keyed.put('R', Ingredient.of(Items.DYE.red()));
             keyed.put('S', Ingredient.of(Items.STRING));
 
+            ItemStackTemplate boxResult = new ItemStackTemplate(
+                registries.lookupOrThrow(Registries.ITEM).getOrThrow(PeachCrisp.itemKey("gift_box")),
+                1,
+                DataComponentPatch.builder()
+                    .set(DataComponents.BLOCK_STATE, BlockItemStateProperties.EMPTY
+                        .with(GiftBoxBlock.OPEN, true)
+                        .with(GiftBoxBlock.SEALED, false))
+                    .build()
+            );
+
             ShapedRecipe recipe = new ShapedRecipe(
                 RecipeBuilder.createCraftingCommonInfo(true),
                 RecipeBuilder.createCraftingBookInfo(RecipeCategory.DECORATIONS, null),
                 ShapedRecipePattern.of(keyed, List.of("PPP", "PRP", "PSP")),
-                new ItemStackTemplate(ModItems.GIFT_BOX, 1)
+                boxResult
             );
 
             AdvancementHolder advancement = output.advancement()
@@ -183,6 +200,32 @@ public class PeachCrispDataGenerator implements DataGeneratorEntrypoint {
                 .requirements(AdvancementRequirements.Strategy.AND)
                 .rewards(AdvancementRewards.Builder.recipe(key).build())
                 .build(modId("recipe/gift_box"));
+
+            output.accept(key, recipe, advancement);
+        }
+
+        private static void shapelessGiftBoxLid(RecipeOutput output) {
+            ResourceKey<Recipe<?>> key = recipeKey("gift_box_lid");
+
+            ShapelessRecipe recipe = new ShapelessRecipe(
+                RecipeBuilder.createCraftingCommonInfo(true),
+                RecipeBuilder.createCraftingBookInfo(RecipeCategory.MISC, null),
+                new ItemStackTemplate(ModItems.GIFT_BOX_LID, 1),
+                List.of(
+                    Ingredient.of(Items.PAPER),
+                    Ingredient.of(Items.PAPER),
+                    Ingredient.of(Items.PAPER),
+                    Ingredient.of(Items.PAPER),
+                    Ingredient.of(Items.DYE.red())
+                )
+            );
+
+            AdvancementHolder advancement = output.advancement()
+                .addCriterion("has_paper", InventoryChangeTrigger.TriggerInstance.hasItems(Items.PAPER))
+                .addCriterion("has_red_dye", InventoryChangeTrigger.TriggerInstance.hasItems(Items.DYE.red()))
+                .requirements(AdvancementRequirements.Strategy.AND)
+                .rewards(AdvancementRewards.Builder.recipe(key).build())
+                .build(modId("recipe/gift_box_lid"));
 
             output.accept(key, recipe, advancement);
         }

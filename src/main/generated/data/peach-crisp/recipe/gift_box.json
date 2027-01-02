@@ -11,6 +11,12 @@
     "PSP"
   ],
   "result": {
+    "components": {
+      "minecraft:block_state": {
+        "open": "true",
+        "sealed": "false"
+      }
+    },
     "id": "peach-crisp:gift_box"
   }
 }
